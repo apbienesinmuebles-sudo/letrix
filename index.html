@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letrix Primaria 3° y 4°</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: juguetón, rápido, de recreo escolar.
+   IDEA: un tablero de juego de mesa con fichas de letras.
+   PICTURE: el tablero mismo, grande, con fichas que se iluminan.
+   COLOUR and TYPE: amarillo girasol, tinta, coral y cielo; Baloo 2 + Nunito.
+   LAYOUT: barra de estadísticas, tablero arriba, lista de palabras debajo. */
+:root{color-scheme:light dark;--bg:light-dark(#ffd23f,#1a1625);--card:light-dark(#fff8e1,#262033);--ink:light-dark(#1a1a1a,#fbf3dc);--mut:light-dark(#5b5130,#b8afc7);--co:#ff4f6d;--sky:#3bc4f2;--line:light-dark(#1a1a1a,#0c0a12);--tile:light-dark(#fffdf5,#332b44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100vh;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+button{font:800 16px Nunito,sans-serif;color:var(--ink);cursor:pointer;min-height:44px;border:3px solid var(--line);border-radius:14px;background:var(--card);padding:8px 16px;box-shadow:0 4px 0 var(--line);transition:transform .08s}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:12px max(4vw,14px) 40px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between;margin-bottom:14px}
+.logo{font:800 34px "Baloo 2",sans-serif;letter-spacing:-.5px;display:flex;align-items:center;gap:6px;background:none;border:0;box-shadow:none;padding:0}
+.logo b{background:var(--co);color:#fff;border:3px solid var(--line);border-radius:10px;padding:0 9px;transform:rotate(-6deg);display:inline-block}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:var(--card);border:3px solid var(--line);border-radius:999px;padding:4px 12px;font-weight:800;white-space:nowrap}
+</style>
+<header class="wrap top" style="padding-bottom:0">
+  <button class="logo" id="home" aria-label="Inicio"><b>L</b>etrix <small style="font:800 14px Nunito,sans-serif;background:var(--card);border:3px solid var(--line);border-radius:999px;padding:2px 10px;margin-left:4px">3° y 4°</small></button>
+  <div class="chips"><span class="chip" title="Monedas">🪙 <span id="coins">0</span></span><span class="chip" title="Racha diaria">🔥 <span id="streak">0</span></span><span class="chip" title="Estrellas">⭐ <span id="stars">0</span></span></div>
+</header>
+
+<style>
+.hero{display:grid;gap:16px}
+.hero h1{font-size:clamp(34px,7vw,52px)}
+.hero p{margin:6px 0 0;color:var(--mut);font-weight:700;max-width:60ch}
+.daily{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--co);color:#fff;border:3px solid var(--line);border-radius:20px;padding:16px 18px;box-shadow:0 6px 0 var(--line)}
+.daily h2{font-size:28px}.daily small{font-weight:700;opacity:.95}
+.daily button{background:#fff;color:#1a1a1a}
+.themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px}
+.th{background:var(--card);border:3px solid var(--line);border-radius:20px;padding:14px;box-shadow:0 6px 0 var(--line);display:grid;gap:10px}
+.th .em{font-size:40px;line-height:1;width:64px;height:64px;display:grid;place-items:center;border-radius:16px;border:3px solid var(--line)}
+.th h3{font-size:24px}
+.lv{display:flex;gap:6px}
+.lv button{flex:1;padding:6px 4px;font-size:14px;line-height:1.1}
+.lv button[disabled]{opacity:.45;cursor:not-allowed}
+.lv span{display:block;font-size:12px;letter-spacing:1px}
+</style>
+<main id="scrHome" class="wrap hero">
+  <div><h1>Repasa lo que ves en clase, una palabra a la vez</h1><p>Siete temas de 3° y 4° de primaria: ciencias, geografía, historia, matemáticas, inglés y tradiciones. Cada palabra trae un dato para aprender. Gana estrellas por velocidad y no pierdas tu racha diaria.</p></div>
+  <div class="daily"><div><h2>Reto del día</h2><small id="dailyInfo">Mismo tablero para todos hoy. ¿Quién lo hace más rápido?</small></div><button id="dailyBtn">Jugar reto ▶</button></div>
+  <div class="themes" id="themes"></div>
+</main>
+
+<style>
+#scrGame{display:none}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.bar h2{font-size:26px;margin-right:auto}
+.stat{background:var(--card);border:3px solid var(--line);border-radius:12px;padding:2px 10px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+#combo{background:var(--sky);color:#0d1b24;transition:transform .2s}
+#combo.pop{transform:scale(1.25)}
+.boardBox{background:var(--sky);border:3px solid var(--line);border-radius:22px;padding:clamp(6px,1.6vw,12px);box-shadow:0 7px 0 var(--line);width:min(100%,560px);margin:0 auto}
+#board{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:clamp(2px,.6vw,4px);touch-action:none;user-select:none;-webkit-user-select:none}
+.c{aspect-ratio:1;display:grid;place-items:center;background:var(--tile);border-radius:clamp(4px,1vw,8px);font:800 calc(min(88vw,520px)/var(--n)*.5) "Baloo 2",sans-serif;line-height:1;border:2px solid transparent;transition:background .15s,transform .15s}
+.c.s{background:#fff17a;color:#1a1a1a;transform:scale(1.08);border-color:var(--line)}
+.c.f{color:#1a1a1a}
+.c.h{animation:hint .5s 4 alternate}
+@keyframes hint{to{background:var(--co);color:#fff;transform:scale(1.15)}}
+.tools{display:flex;gap:10px;justify-content:center;margin:18px 0 6px;flex-wrap:wrap}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px;margin-top:14px}
+.w{background:var(--card);border:3px solid var(--line);border-radius:12px;padding:6px 10px;font-weight:800;letter-spacing:1px;text-align:center}
+.w.ok{text-decoration:line-through 3px;opacity:.6}
+.fact{min-height:72px;margin-top:14px;background:var(--card);border:3px dashed var(--line);border-radius:16px;padding:10px 14px;font-weight:700}
+.fact b{font-family:"Baloo 2",sans-serif;font-size:20px;color:var(--co)}
+</style>
+<main id="scrGame" class="wrap">
+  <div class="bar"><h2 id="gTitle">Animales</h2><span class="stat">⏱ <span id="time">0:00</span></span><span class="stat">🏆 <span id="score">0</span></span><span class="stat" id="combo">x1</span></div>
+  <div class="boardBox"><div id="board"></div></div>
+  <div class="tools"><button id="hintBtn">💡 Pista (25 🪙)</button><button id="newBtn">🔄 Nuevo tablero</button></div>
+  <div class="fact" id="fact" aria-live="polite">Arrastra el dedo o el mouse sobre las letras para marcar una palabra. Encuentra varias seguidas para activar el combo.</div>
+  <div class="words" id="words"></div>
+</main>
+
+<style>
+.modal{position:fixed;inset:0;background:rgb(0 0 0/.55);display:none;place-items:center;padding:16px;z-index:10}
+.modal.on{display:grid}
+.box{background:var(--card);border:3px solid var(--line);border-radius:24px;box-shadow:0 8px 0 var(--line);padding:22px;max-width:420px;width:100%;text-align:center;display:grid;gap:12px}
+.box h2{font-size:38px}
+.big{font-size:52px;letter-spacing:6px}
+.box .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.go{background:var(--co);color:#fff}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:800;opacity:0;transition:opacity .2s;pointer-events:none;z-index:11;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+.cf{position:fixed;top:-20px;width:10px;height:14px;z-index:12;pointer-events:none;animation:fall 2.4s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+</style>
+<div class="modal" id="win"><div class="box">
+  <h2 id="wT">¡Lo lograste!</h2><div class="big" id="wS">⭐⭐⭐</div><p id="wD" style="margin:0;font-weight:700"></p>
+  <div class="row"><button id="shareBtn">📋 Retar a un amigo</button><button class="go" id="nextBtn">Siguiente ▶</button></div>
+  <button id="menuBtn">Volver al menú</button>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const T={"seres": {"n": "Seres vivos", "e": "🌱", "c": "#a8e6a1", "w": [["CELULA", "Es la unidad más pequeña de la vida: todos los seres vivos están formados por células."], ["PLANTA", "Fabrica su propio alimento con la luz del sol mediante la fotosíntesis."], ["HONGO", "No es planta ni animal: los hongos forman su propio reino."], ["SEMILLA", "Guarda una planta bebé y el alimento que necesita para empezar a crecer."], ["RAIZ", "Absorbe agua y minerales del suelo y sujeta la planta a la tierra."], ["HOJA", "Ahí ocurre la fotosíntesis gracias a la clorofila, que le da su color verde."], ["HABITAT", "Es el lugar donde un ser vivo encuentra lo que necesita para vivir."], ["HERBIVORO", "Animal que come solo plantas, como la vaca o el conejo."], ["CARNIVORO", "Animal que se alimenta de otros animales, como el león."], ["ECOSISTEMA", "Seres vivos y su entorno (agua, suelo, aire) que se relacionan entre sí."]]}, "materia": {"n": "Materia y energía", "e": "⚡", "c": "#9fd8ff", "w": [["SOLIDO", "Tiene forma propia, como una piedra o un cubo de hielo."], ["LIQUIDO", "Toma la forma del recipiente que lo contiene, como el agua en un vaso."], ["GAS", "Se expande y ocupa todo el espacio disponible, como el aire."], ["MASA", "Es la cantidad de materia de un objeto; se mide en kilogramos."], ["VOLUMEN", "Es el espacio que ocupa un objeto; se puede medir en litros."], ["ENERGIA", "Es la capacidad de producir cambios o movimiento."], ["CALOR", "Siempre pasa de los objetos más calientes a los más fríos."], ["FUSION", "Es el paso de sólido a líquido, como cuando se derrite el hielo."], ["IMAN", "Atrae objetos de hierro y tiene dos polos: norte y sur."], ["LUZ", "Viaja en línea recta y es lo más rápido que existe."]]}, "mexico": {"n": "México y sus regiones", "e": "🗺️", "c": "#ffb27a", "w": [["ESTADOS", "México tiene 32 entidades federativas: 31 estados y la Ciudad de México."], ["CAPITAL", "La Ciudad de México es la capital del país."], ["SIERRA", "La Sierra Madre Occidental y la Oriental recorren el país de norte a sur."], ["VOLCAN", "El Pico de Orizaba o Citlaltépetl es el volcán y la montaña más alta de México."], ["DESIERTO", "El desierto de Chihuahua es el más grande de Norteamérica."], ["SELVA", "En la selva Lacandona, en Chiapas, vive una enorme variedad de plantas y animales."], ["GOLFO", "El Golfo de México baña las costas de estados como Veracruz y Tabasco."], ["PACIFICO", "Es el océano más grande del mundo y baña la costa oeste de México."], ["RIO", "El Usumacinta es uno de los ríos más caudalosos de México."], ["PENINSULA", "Baja California y Yucatán son penínsulas: tierra rodeada de agua por tres lados."]]}, "prehispanico": {"n": "Culturas prehispánicas", "e": "🛕", "c": "#ffd27a", "w": [["OLMECAS", "Se les llama la cultura madre de Mesoamérica; tallaron enormes cabezas de piedra."], ["MAYAS", "Usaban el cero y crearon un calendario muy preciso."], ["MEXICAS", "Fundaron Tenochtitlan en 1325, sobre un islote del lago de Texcoco."], ["PIRAMIDE", "La Pirámide del Sol, en Teotihuacan, es una de las más grandes de América."], ["CHINAMPA", "Isla artificial para cultivar sobre el agua; todavía existen en Xochimilco."], ["CODICE", "Libro pintado con imágenes y glifos para guardar la historia y los conocimientos."], ["MAIZ", "Era la base de su alimentación; los mayas contaban que los humanos fueron hechos de maíz."], ["CACAO", "Sus semillas eran tan valiosas que se usaban como moneda."], ["TLATOANI", "Era el gobernante de los mexicas; Moctezuma fue uno de ellos."], ["CALENDARIO", "La Piedra del Sol es un famoso monumento mexica relacionado con su calendario."]]}, "mate": {"n": "Matemáticas", "e": "➗", "c": "#c9b8ff", "w": [["SUMA", "Sirve para juntar cantidades; su resultado se llama suma o total."], ["RESTA", "Sirve para quitar una cantidad a otra; su resultado se llama diferencia."], ["PRODUCTO", "Es el resultado de una multiplicación."], ["COCIENTE", "Es el resultado de una división."], ["FRACCION", "Representa partes iguales de un entero, como 1/2 o 3/4."], ["DECENA", "Es un grupo de 10 unidades."], ["CENTENA", "Es un grupo de 100 unidades, o sea, 10 decenas."], ["PERIMETRO", "Es la medida del contorno de una figura: la suma de sus lados."], ["TRIANGULO", "Figura de tres lados; sus ángulos interiores suman 180 grados."], ["CUADRADO", "Tiene cuatro lados iguales y cuatro ángulos rectos."]]}, "ingles": {"n": "Inglés: mi salón", "e": "✏️", "c": "#ffb3c1", "w": [["PENCIL", "PENCIL = lápiz"], ["ERASER", "ERASER = goma de borrar"], ["NOTEBOOK", "NOTEBOOK = cuaderno"], ["RULER", "RULER = regla"], ["CHAIR", "CHAIR = silla"], ["DESK", "DESK = pupitre o escritorio"], ["BACKPACK", "BACKPACK = mochila"], ["SCISSORS", "SCISSORS = tijeras"], ["TEACHER", "TEACHER = maestro o maestra"], ["CLASSROOM", "CLASSROOM = salón de clases"]]}, "navidad": {"n": "Navidad y tradiciones", "e": "🎄", "c": "#ff9a9a", "w": [["POSADAS", "Se celebran del 16 al 24 de diciembre y recuerdan el camino de María y José."], ["PASTORELA", "Obra de teatro sobre los pastores que viajan para conocer al niño Jesús."], ["NOCHEBUENA", "Esta flor es originaria de México; los mexicas la llamaban cuetlaxóchitl."], ["PONCHE", "Bebida caliente con frutas como tejocote, guayaba y caña."], ["VILLANCICO", "Canción tradicional que se canta en Navidad."], ["ESTRELLA", "La piñata tradicional tiene forma de estrella de siete picos."], ["INVIERNO", "Comienza alrededor del 21 de diciembre, el día más corto del año en el hemisferio norte."], ["REYES", "El 6 de enero se celebra el Día de Reyes."], ["ROSCA", "Quien encuentra el muñequito en la rosca invita los tamales el 2 de febrero."], ["TAMALES", "Se comen el Día de la Candelaria, el 2 de febrero."]]}};
+const L=[{z:8,n:6,d:4,lab:'Fácil'},{z:10,n:8,d:6,lab:'Medio'},{z:12,n:10,d:8,lab:'Difícil'}];
+const D=[[0,1],[1,0],[1,1],[-1,1],[0,-1],[-1,0],[-1,-1],[1,-1]];
+const $=id=>document.getElementById(id);
+const today=()=>{const d=new Date();return d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate()};
+const yest=()=>{const d=new Date();d.setDate(d.getDate()-1);return d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate()};
+let S={coins:50,st:{},streak:0,lastD:0,best:{}};
+try{Object.assign(S,JSON.parse(localStorage.getItem('letrixPrimaria34')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('letrixPrimaria34',JSON.stringify(S))}catch(e){}};
+const mul=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+
+function hud(){$('coins').textContent=S.coins;$('streak').textContent=S.lastD>=yest()?S.streak:0;$('stars').textContent=Object.values(S.st).reduce((a,b)=>a+b,0)}
+function stars(k){return S.st[k]||0}
+function renderHome(){
+ $('themes').innerHTML=Object.entries(T).map(([k,t])=>`<div class="th"><div style="display:flex;gap:12px;align-items:center"><div class="em" style="background:${t.c}">${t.e}</div><h3>${t.n}</h3></div><div class="lv">${L.map((l,i)=>{const ok=i==0||stars(k+i-1)>0,s=stars(k+i);return `<button data-t="${k}" data-l="${i}" ${ok?'':'disabled'}>${ok?l.lab:'🔒'}<span>${'★'.repeat(s)}${'☆'.repeat(3-s)}</span></button>`}).join('')}</div></div>`).join('');
+ const done=S.lastD===today();$('dailyBtn').textContent=done?'Repetir reto ▶':'Jugar reto ▶';
+ $('dailyInfo').textContent=done?'¡Reto de hoy completado! Vuelve mañana para mantener tu racha 🔥':'Mismo tablero para todos hoy. Complétalo para sumar a tu racha 🔥';
+ hud()}
+$('themes').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(b&&!b.disabled)start(b.dataset.t,+b.dataset.l)});
+
+let G=null,timer=null,ac=null;
+function beep(f,d=.09){try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;o.type='triangle';g.gain.setValueAtTime(.12,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+d*2);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+d*2)}catch(e){}}
+
+function gen(words,z,nd,rnd){
+ const g=Array(z*z).fill(''),pl=[];
+ for(const [w,f] of words.slice().sort((a,b)=>b[0].length-a[0].length)){
+  for(let k=0;k<300;k++){const [dr,dc]=D[Math.floor(rnd()*nd)],r=Math.floor(rnd()*z),c=Math.floor(rnd()*z);
+   const er=r+dr*(w.length-1),ec=c+dc*(w.length-1);if(er<0||er>=z||ec<0||ec>=z)continue;
+   let ok=true;for(let i=0;i<w.length;i++){const v=g[(r+dr*i)*z+c+dc*i];if(v&&v!==w[i]){ok=false;break}}
+   if(!ok)continue;const cells=[];for(let i=0;i<w.length;i++){const p=(r+dr*i)*z+c+dc*i;g[p]=w[i];cells.push(p)}pl.push({w,f,cells,ok:false});break}}
+ const A='ABCDEFGHIJLMNOPRSTUVZ';for(let i=0;i<g.length;i++)if(!g[i])g[i]=A[Math.floor(rnd()*A.length)];
+ return{g,pl}}
+
+function start(tk,li,daily=false){
+ const seed=daily?today():Date.now()%1e9,rnd=mul(seed);
+ if(daily){const ks=Object.keys(T);tk=ks[seed%ks.length];li=1}
+ const t=T[tk],l=L[li],pool=t.w.filter(x=>x[0].length<=l.z).sort(()=>rnd()-.5).slice(0,l.n);
+ const {g,pl}=gen(pool,l.z,l.d,rnd);
+ pl.sort((a,b)=>a.w.localeCompare(b.w)).forEach((p,i,a)=>p.h=Math.round(i*360/a.length));
+ G={tk,li,daily,z:l.z,g,pl,t0:Date.now(),score:0,combo:1,lastF:0,earned:0};
+ $('gTitle').textContent=daily?'Reto del día · '+t.n:t.n+' · '+l.lab;
+ $('board').style.setProperty('--n',l.z);
+ $('board').innerHTML=g.map((ch,i)=>`<div class="c" data-i="${i}">${ch}</div>`).join('');
+ drawWords();$('score').textContent=0;setCombo(1);
+ $('fact').innerHTML='Arrastra el dedo o el mouse sobre las letras para marcar una palabra. Encuentra varias seguidas para activar el combo.';
+ clearInterval(timer);timer=setInterval(tick,500);tick();
+ $('scrHome').style.display='none';$('scrGame').style.display='block';window.scrollTo(0,0)}
+function drawWords(){$('words').innerHTML=G.pl.map(p=>`<div class="w ${p.ok?'ok':''}" style="${p.ok?`background:hsl(${p.h} 85% 75%);color:#1a1a1a`:''}">${p.w}</div>`).join('')}
+const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function tick(){$('time').textContent=fmt(Math.floor((Date.now()-G.t0)/1000));if(G.combo>1&&Date.now()-G.lastF>9000)setCombo(1)}
+function setCombo(n){G.combo=n;const c=$('combo');c.textContent='x'+n;c.classList.add('pop');setTimeout(()=>c.classList.remove('pop'),200)}
+
+let sel=null;
+const cellAt=(x,y)=>{const e=document.elementFromPoint(x,y);return e&&e.classList.contains('c')?+e.dataset.i:null};
+function path(a,b){const z=G.z,r0=Math.floor(a/z),c0=a%z;let dr=Math.floor(b/z)-r0,dc=b%z-c0;
+ if(!(dr==0||dc==0||Math.abs(dr)==Math.abs(dc))){const ang=Math.round(Math.atan2(dr,dc)/(Math.PI/4)),len=Math.max(Math.abs(dr),Math.abs(dc));const u=[[0,1],[1,1],[1,0],[1,-1],[0,-1],[-1,-1],[-1,0],[-1,1]][(ang+8)%8];dr=u[0]*len;dc=u[1]*len}
+ const n=Math.max(Math.abs(dr),Math.abs(dc)),sr=Math.sign(dr),sc=Math.sign(dc),out=[];
+ for(let i=0;i<=n;i++){const r=r0+sr*i,c=c0+sc*i;if(r<0||r>=z||c<0||c>=z)break;out.push(r*z+c)}return out}
+function paintSel(cells){document.querySelectorAll('.c.s').forEach(e=>e.classList.remove('s'));const cs=$('board').children;cells.forEach(i=>cs[i].classList.add('s'))}
+$('board').addEventListener('pointerdown',e=>{const i=cellAt(e.clientX,e.clientY);if(i==null)return;e.preventDefault();$('board').setPointerCapture(e.pointerId);sel={a:i,cells:[i]};paintSel(sel.cells);beep(520,.04)});
+$('board').addEventListener('pointermove',e=>{if(!sel)return;const i=cellAt(e.clientX,e.clientY);if(i==null)return;const p=path(sel.a,i);if(p.length!==sel.cells.length){sel.cells=p;paintSel(p);beep(520+p.length*40,.03)}});
+const end=()=>{if(!sel)return;const cells=sel.cells;sel=null;paintSel([]);check(cells)};
+$('board').addEventListener('pointerup',end);$('board').addEventListener('pointercancel',end);
+
+function check(cells){
+ const s=cells.map(i=>G.g[i]).join(''),r=[...s].reverse().join('');
+ const p=G.pl.find(p=>!p.ok&&(p.w===s||p.w===r));
+ if(!p){if(cells.length>2)beep(180,.12);return}
+ p.ok=true;const now=Date.now();setCombo(now-G.lastF<9000&&G.lastF?Math.min(G.combo+1,5):1);G.lastF=now;
+ const pts=p.w.length*10*G.combo,coin=5*G.combo;G.score+=pts;G.earned+=coin;S.coins+=coin;save();hud();
+ $('score').textContent=G.score;
+ const cs=$('board').children;cells.forEach(i=>{cs[i].classList.add('f');cs[i].style.background=`hsl(${p.h} 85% 72%)`});
+ drawWords();$('fact').innerHTML=`<b>${p.w}</b> +${pts} pts${G.combo>1?' · combo x'+G.combo+' 🔥':''}<br>${p.f}`;
+ [660,880,1100].forEach((f,k)=>setTimeout(()=>beep(f),k*70));
+ if(G.pl.every(p=>p.ok))setTimeout(finish,500)}
+
+function finish(){
+ clearInterval(timer);const sec=Math.floor((Date.now()-G.t0)/1000),n=G.pl.length;
+ const st=sec<=n*12?3:sec<=n*25?2:1,key=G.tk+G.li;
+ let extra='';
+ if(G.daily){if(S.lastD!==today()){S.streak=S.lastD===yest()?S.streak+1:1;S.lastD=today();S.coins+=30;G.earned+=30;extra=' · Racha: '+S.streak+' 🔥 (+30 🪙)'}}
+ else{if(st>stars(key))S.st[key]=st;const bk=key;if(!S.best[bk]||sec<S.best[bk])S.best[bk]=sec}
+ save();hud();
+ $('wT').textContent=st==3?'¡Increíble!':st==2?'¡Muy bien!':'¡Completado!';
+ $('wS').textContent='⭐'.repeat(st)+'☆'.repeat(3-st);
+ $('wD').textContent=`${n} palabras en ${fmt(sec)} · ${G.score} pts · +${G.earned} 🪙${extra}${st<3?` · Para 3⭐ termina en menos de ${fmt(n*12)}`:''}`;
+ G.share=`Hice ${'⭐'.repeat(st)} en Letrix Primaria (${G.daily?'Reto del día':T[G.tk].n+' '+L[G.li].lab}) en ${fmt(sec)} con ${G.score} puntos. ¿Me ganas?`;
+ const last=G.daily||G.li==2;$('nextBtn').textContent=last?'Otro tablero ▶':'Siguiente nivel ▶';
+ $('win').classList.add('on');confetti();renderHome()}
+function confetti(){const cols=['#ff4f6d','#3bc4f2','#ffd23f','#7be07b','#fff'];for(let i=0;i<50;i++){const s=document.createElement('span');s.className='cf';s.style.left=Math.random()*100+'vw';s.style.background=cols[i%5];s.style.animationDelay=Math.random()*.6+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3200)}}
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2200)}
+
+$('hintBtn').onclick=()=>{const p=G.pl.find(p=>!p.ok);if(!p)return;if(S.coins<25){toast('Te faltan monedas. Encuentra palabras para ganar más 🪙');return}
+ S.coins-=25;save();hud();const c=$('board').children[p.cells[0]];c.classList.remove('h');void c.offsetWidth;c.classList.add('h');toast('La palabra '+p.w+' empieza aquí 👀')};
+$('newBtn').onclick=()=>start(G.tk,G.li,false);
+$('nextBtn').onclick=()=>{$('win').classList.remove('on');if(G.daily)start(G.tk,1);else start(G.tk,Math.min(G.li+1,2))};
+$('menuBtn').onclick=()=>{$('win').classList.remove('on');goHome()};
+$('shareBtn').onclick=async()=>{try{await navigator.clipboard.writeText(G.share);toast('Copiado. ¡Pégalo en WhatsApp o redes!')}catch(e){toast(G.share)}};
+$('dailyBtn').onclick=()=>start(null,1,true);
+function goHome(){clearInterval(timer);$('scrGame').style.display='none';$('scrHome').style.display='grid';renderHome()}
+$('home').onclick=goHome;
+renderHome();
+}
+</script>
+</body>
+</html>
