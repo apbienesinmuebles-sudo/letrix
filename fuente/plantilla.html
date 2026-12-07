@@ -328,6 +328,7 @@ const HOW={
  sopa:['Sopa con pistas','🔍','Lee cada pista y busca la palabra en la sopa. Desliza el dedo de la primera a la última letra, o toca la primera letra y luego la última. Una palabra equivocada cuenta como error.'],
  race:['Carrera','🏁','Responde 8 operaciones bien antes de que se acabe el tiempo. Tienes 3 vidas.']
 };
+const FRAMED=(()=>{try{return window.self!==window.top}catch(e){return true}})();
 const AV=['🦊','🐼','🐯','🦁','🐸','🐵','🦉','🐙','🦄','🐢','🐬','🐝'];
 const $=id=>document.getElementById(id);
 const rnd=()=>{try{const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]/4294967296}catch(e){return Math.random()}};
@@ -547,7 +548,7 @@ function renderWelcome(){const w=W,box=$('wbox');
   box.querySelector('.avs').onclick=e=>{const b=e.target.closest('[data-av]');if(!b)return;w.av=b.dataset.av;box.querySelectorAll('.av').forEach(x=>x.classList.toggle('on',x===b))};
   $('wName').oninput=e=>w.name=e.target.value;
   $('wNext').onclick=()=>{w.name=($('wName').value||'').trim().slice(0,16);if(!w.name){toast('Escribe tu nombre o un apodo ✏️');$('wName').focus();return}if(w.edit){const p=GS.profiles.find(x=>x.id===w.edit);p.name=w.name;p.av=w.av;saveG();hud();openSet();return}w.step=2;renderWelcome()};
-  if($('wCancel'))$('wCancel').onclick=()=>{if(P)w.edit?openSet():goHome()};setTimeout(()=>$('wName').focus(),50);return}
+  if($('wCancel'))$('wCancel').onclick=()=>{if(P)w.edit?openSet():goHome()};setTimeout(()=>{const n=$('wName');if(n)n.focus()},50);return}
  if(w.step===2){box.innerHTML=`<div class="wstep">Paso 2 de 3</div><h1>¿En qué grado vas, ${esc(w.name)}?</h1><div class="glist">${Object.entries(LV).map(([k,l])=>`<button class="gbtn ${w.lvl===k?'on':''}" data-lv="${k}"><b>${l.n}</b><small>${k==='f6'?'Secundaria, de 1° a 3°':'Primaria'} · Fase ${k.slice(1)} de la SEP</small></button>`).join('')}</div><div class="wnav"><button id="wBack">← Atrás</button><button class="go big1" id="wNext">Siguiente ▶</button></div>`;
   box.querySelector('.glist').onclick=e=>{const b=e.target.closest('[data-lv]');if(!b)return;w.lvl=b.dataset.lv;box.querySelectorAll('.gbtn').forEach(x=>x.classList.toggle('on',x===b))};
   $('wBack').onclick=()=>{w.step=1;renderWelcome()};$('wNext').onclick=()=>{if(!w.lvl)return toast('Toca tu grado 👆');if(w.tts===null)w.tts=w.lvl==='f3';w.step=3;renderWelcome()};return}
@@ -784,6 +785,7 @@ $('prMiss').onclick=e=>{const b=e.target.closest('[data-rb]');if(b)startReview(b
 function reportText(){const p=prof(),a=accAll(),ml=missList().slice(0,8),rows=Object.keys(B).filter(k=>B[k].lv===P.lvl||(P.p[k]||0)>0);
  return ['📊 Reporte de Letrix',`Alumno(a): ${p.name} · ${cap(LV[P.lvl].full)}`,`Fecha: ${new Date().toLocaleDateString('es-MX',{day:'numeric',month:'long',year:'numeric'})}`,`Estrellas: ${totalStars()} · Niveles superados: ${totalLevels()} · Precisión: ${a.p==null?'sin datos':a.p+' %'} · Racha: ${P.lastD>=yest()?P.streak:0} días`,'','Por bloque:',...rows.map(k=>{const ac=accB(k);return `- ${B[k].n} (${LV[B[k].lv].n}): nivel ${P.p[k]||0} de 10, ${blockStars(k)} de 30 estrellas, precisión ${ac==null?'sin datos':ac+' %'}`}),'',ml.length?'Temas para repasar: '+ml.map(m=>`${m.t} (${B[m.bid].n})`).join(', '):'Temas para repasar: ninguno por ahora.',`Insignias: ${Object.keys(P.badges).map(id=>{const x=BADGES.find(y=>y[0]===id);return x?x[1]+' '+x[2]:''}).filter(Boolean).join(', ')||'aún ninguna'}`].join('\n')}
 $('prCopy').onclick=()=>copyText(reportText(),'Reporte copiado. Pégalo en WhatsApp o en un correo.');
+if(FRAMED)$('prPrint').style.display='none';
 $('prPrint').onclick=()=>{try{window.print()}catch(e){toast('Tu navegador no permite imprimir desde aquí; usa «Copiar reporte».')}};
 
 /* ---------- Guía ---------- */
@@ -799,12 +801,12 @@ function renderSet(){const p=prof(),seg=(key,opts)=>`<div class="seg">${opts.map
 ${tts.ok?`<section class="sbox"><h2>Leer en voz alta</h2><p class="note">Ideal para quienes empiezan a leer. En «Automático», Letrix lee cada pregunta y sus opciones.</p>${seg('tts',[['off','Apagado'],['tap','Al tocar 🔊'],['auto','Automático']])}<div class="tools left"><button id="sTest">🔊 Probar la voz</button></div></section>`:''}
 <section class="sbox"><h2>Tiempo para responder</h2><p class="note">Aplica a los niveles con reloj y a la carrera de matemáticas. El Contrarreloj siempre dura 60 segundos.</p>${seg('time',[['n','Normal'],['x','Más tiempo'],['off','Sin límite']])}</section>
 <section class="sbox"><h2>Tamaño de letra</h2>${seg('big',[[0,'Normal'],[1,'Grande']])}</section>
-<section class="sbox"><h2>Respaldo de tu avance</h2><p class="note">Tu avance se guarda solo en este dispositivo. Haz un respaldo para no perderlo o para pasarlo a otro teléfono o tableta.</p><div class="tools left"><button id="bkDown">💾 Descargar archivo</button><button id="bkCopy">📋 Copiar código</button><button id="bkLoad">📂 Restaurar</button></div><input type="file" id="bkFile" accept=".json,application/json" hidden></section>
+<section class="sbox"><h2>Respaldo de tu avance</h2><p class="note">Tu avance se guarda solo en este dispositivo. Haz un respaldo para no perderlo o para pasarlo a otro teléfono o tableta.</p><div class="tools left">${FRAMED?'':'<button id="bkDown">💾 Descargar archivo</button>'}<button id="bkCopy">📋 Copiar código</button><button id="bkLoad">📂 Restaurar</button></div><input type="file" id="bkFile" accept=".json,application/json" hidden></section>
 <section class="sbox"><h2>Borrar</h2><div class="tools left"><button id="sReset">🗑️ Borrar el avance de este perfil</button><button id="sDel">❌ Eliminar este perfil</button></div></section>
 <p class="note">Letrix versión 5 · Contenidos alineados a los programas sintéticos de la SEP. Tipografías Baloo 2 y Nunito con licencia SIL Open Font.</p>`;
  $('sEdit').onclick=()=>startWelcome('edit',GS.cur);$('sSwitch').onclick=profileMenu;$('sNew').onclick=()=>GS.profiles.length<8?startWelcome('new'):toast('Máximo 8 perfiles por dispositivo');
  if($('sTest'))$('sTest').onclick=()=>say([['¡Hola! Así suena la lectura en voz alta de Letrix.','es-MX']],true);
- $('bkDown').onclick=()=>{try{const blob=new Blob([backupJSON()],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='letrix-respaldo-'+today()+'.json';document.body.appendChild(a);a.click();a.remove();toast('Respaldo descargado 💾')}catch(e){toast('No se pudo descargar; usa «Copiar código».')}};
+ if($('bkDown'))$('bkDown').onclick=()=>{try{const blob=new Blob([backupJSON()],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='letrix-respaldo-'+today()+'.json';document.body.appendChild(a);a.click();a.remove();toast('Respaldo descargado 💾')}catch(e){toast('No se pudo descargar; usa «Copiar código».')}};
  $('bkCopy').onclick=()=>copyText('LETRIX5:'+btoa(unescape(encodeURIComponent(backupJSON()))),'Código copiado. Guárdalo en tus notas o mándatelo por WhatsApp.');
  $('bkLoad').onclick=()=>modal('Restaurar avance','📂','<p>Pega aquí tu código de respaldo o elige el archivo que descargaste.</p><textarea id="bkTxt" placeholder="LETRIX5:..."></textarea>',[{t:'Restaurar desde el código',go:1,f:()=>{const v=(document.getElementById('bkTxt').value||'').trim();try{restore(JSON.parse(decodeURIComponent(escape(atob(v.replace(/^LETRIX5:/,''))))))}catch(e){toast('Ese código no es válido.')}}},{t:'Elegir archivo',f:()=>$('bkFile').click()},{t:'Cancelar'}]);
  $('bkFile').onchange=e=>{const f=e.target.files&&e.target.files[0];if(!f)return;f.text().then(t=>{try{restore(JSON.parse(t))}catch(_){toast('Ese archivo no es un respaldo de Letrix.')}})};

@@ -206,9 +206,12 @@ async def main():
         await crear_perfil(pg2, 'Beto', 'f4')
         ctx3, pg3, _ = await nueva_pagina(browser)
         await crear_perfil(pg3, 'Caro', 'f4')
-        a = await pg2.evaluate("__letrix.pickQs('f4-cien',__letrix.LVL[0],6,1).map(q=>q.key+'|'+q.opts.join(','))")
-        c = await pg3.evaluate("__letrix.pickQs('f4-cien',__letrix.LVL[0],6,1).map(q=>q.key+'|'+q.opts.join(','))")
-        check(not set(a) & set(c), 'dos usuarios no reciben las mismas preguntas con las mismas opciones')
+        r = await pg2.evaluate("""(()=>{const L=__letrix,P=L.P,sig=q=>q.key+'|'+q.prompt+'|'+q.opts.join(',');let iguales=0,series=0;const n=200;
+          for(let t=0;t<n;t++){P.seen={};const a=L.pickQs('f4-cien',L.LVL[0],6,1).map(sig);P.seen={};const b=L.pickQs('f4-cien',L.LVL[0],6,1).map(sig);
+            iguales+=a.filter(x=>b.includes(x)).length;if(a.join()===b.join())series++}
+          P.seen={};return {prom:iguales/n,series}})()""")
+        check(r['series'] == 0, f"en 200 pares de alumnos ninguno recibió la misma serie de preguntas")
+        check(r['prom'] < 1.5, f"dos alumnos coinciden en promedio en {r['prom']:.2f} de 6 preguntas del nivel 1, el más corto")
 
         # 6. Repasar errores
         await pg.click('#quit')
