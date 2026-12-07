@@ -30,7 +30,17 @@
     ["Verso", "Cada línea de un poema.", 3],
     ["Signos de interrogación", "Se usan para hacer preguntas: ¿ al inicio y ? al final.", 3],
     ["Signos de admiración", "Se usan para expresar emoción: ¡ al inicio y ! al final.", 3],
-    ["Orden alfabético", "Acomodar palabras según sus letras, como en un diccionario.", 3]
+    ["Orden alfabético", "Acomodar palabras según sus letras, como en un diccionario.", 3],
+    ["Recado", "Papelito con un mensaje corto para alguien que no está, como «Fui a la tienda».", 1],
+    ["Arrullo", "Canción suave que se canta para dormir a un bebé.", 1],
+    ["Nota informativa", "Texto breve que cuenta algo que pasó en la escuela o la comunidad: qué, cuándo y dónde.", 2],
+    ["Entrevista", "Conversación en la que haces preguntas a una persona para conocer lo que sabe o lo que vivió.", 2],
+    ["Carta", "Texto que se envía a una persona; lleva fecha, saludo, mensaje, despedida y firma.", 2],
+    ["Anuncio", "Mensaje que invita a comprar algo o a asistir a un evento.", 2],
+    ["Ronda infantil", "Juego cantado en el que niñas y niños se toman de las manos y giran en círculo.", 2],
+    ["Medios de comunicación", "La radio, la televisión, los periódicos e internet sirven para informarnos.", 3],
+    ["Fantasía", "Cosas que solo pasan en los cuentos, como un dragón que habla.", 3],
+    ["Correo electrónico", "Mensaje escrito que se envía por internet y llega en segundos.", 3]
   ],
   "x": [
     ["Receta", "Mamá quiere preparar hot cakes y necesita saber los ingredientes y los pasos. ¿Qué texto debe leer?"],
@@ -38,7 +48,8 @@
     ["Signos de interrogación", "Quieres escribir «Cómo te llamas» como una pregunta. ¿Qué signos necesitas?"],
     ["Cartel", "La escuela quiere invitar a todos al festival con un anuncio grande en la entrada. ¿Qué deben hacer?"],
     ["Moraleja", "Al terminar la fábula de la liebre y la tortuga aprendes que no hay que confiarse. ¿Cómo se llama esa enseñanza?"],
-    ["Adivinanza", "«Blanco por dentro, verde por fuera; si quieres que te lo diga, espera.» ¿Qué tipo de texto es?"]
+    ["Adivinanza", "«Blanco por dentro, verde por fuera; si quieres que te lo diga, espera.» ¿Qué tipo de texto es?"],
+    ["Recado", "Le dejas a tu hermano un papelito en su cama que dice «Te guardé pastel en el refri». ¿Qué le escribiste?"]
   ]},
 "f3-mat": {"lv": "f3", "n": "Matemáticas", "e": "🔢", "c": "#9fd8ff", "k": "mat", "campo": "Saberes y Pensamiento Científico",
   "cards": [
@@ -51,7 +62,10 @@
     ["Número anterior", "El que va justo antes: antes del 20 va el 19."],
     ["Número siguiente", "El que va justo después: después del 20 va el 21."],
     ["Figuras", "El triángulo tiene 3 lados, el cuadrado y el rectángulo tienen 4 y el círculo no tiene lados."],
-    ["Medidas", "1 metro = 100 centímetros; 1 kilogramo = 1,000 gramos; 1 hora = 60 minutos."]
+    ["Medir y el calendario", "Se puede medir con clips, pasos o cuartas. Una semana tiene 7 días y un año tiene 12 meses."],
+    ["Pictograma", "Gráfica que usa dibujos para contar: cada dibujo vale un voto o un objeto."],
+    ["Signos < y >", "El signo abre hacia el número mayor: 9 > 4 y 4 < 9."],
+    ["Repartir", "Dar partes iguales: 12 dulces entre 3 niños son 4 para cada uno."]
   ]},
 "f3-cien": {"lv": "f3", "n": "Ciencias", "e": "🔬", "c": "#a8e6a1", "k": "it", "campo": "Saberes y Pensamiento Científico",
   "it": [
@@ -84,14 +98,22 @@
     ["Día y noche", "Se forman porque la Tierra gira sobre sí misma.", 3],
     ["Sol", "Estrella que nos da luz y calor.", 3],
     ["Esqueleto", "Conjunto de todos los huesos del cuerpo.", 3],
-    ["Músculos", "Partes del cuerpo que nos permiten movernos y hacer fuerza.", 3]
+    ["Músculos", "Partes del cuerpo que nos permiten movernos y hacer fuerza.", 3],
+    ["Luz", "Viene del Sol, de un foco o de una vela; sin ella todo estaría oscuro.", 1],
+    ["Fuerza", "Empujar o jalar algo para moverlo o cambiar su forma.", 2],
+    ["Sonido", "Lo escuchamos cuando algo vibra, como un tambor al golpearlo.", 2],
+    ["Sombra", "Se forma cuando un objeto tapa la luz.", 2],
+    ["Estaciones del año", "Primavera, verano, otoño e invierno.", 3],
+    ["Gas", "Material que no vemos pero ocupa espacio, como el aire dentro de un globo.", 3]
   ],
   "x": [
     ["Olfato", "Desde tu cuarto sabes que en la cocina están horneando pan. ¿Qué sentido usaste?"],
     ["Ovíparo", "Un pollito sale de un cascarón. ¿Qué tipo de animal es la gallina?"],
     ["Herbívoro", "Una vaca pasa el día comiendo pasto y nada más. ¿Qué tipo de animal es?"],
     ["Raíz", "Riegas una planta. ¿Qué parte de la planta toma el agua de la tierra?"],
-    ["Líquido", "Pasas jugo de un vaso a una botella y toma la forma de la botella. ¿Qué tipo de material es el jugo?"]
+    ["Líquido", "Pasas jugo de un vaso a una botella y toma la forma de la botella. ¿Qué tipo de material es el jugo?"],
+    ["Sombra", "En la tarde ves en el piso del patio una figura oscura con tu forma que te sigue. ¿Qué es?"],
+    ["Fuerza", "Aplastas una bola de plastilina con la mano y cambia de forma. ¿Qué le aplicaste?"]
   ]},
 "f3-soc": {"lv": "f3", "n": "Ética, naturaleza y sociedad", "e": "🏘️", "c": "#ffd27a", "k": "it", "campo": "Ética, Naturaleza y Sociedades",
   "it": [
@@ -124,14 +146,20 @@
     ["16 de septiembre", "Fecha en que se celebra el inicio de la Independencia de México.", 3],
     ["20 de noviembre", "Fecha en que se conmemora el inicio de la Revolución Mexicana.", 3],
     ["Paisaje", "Lo que vemos en un lugar: montañas, ríos, casas y calles.", 3],
-    ["Contaminación", "Daño al aire, al agua o al suelo por basura, humo o químicos.", 3]
+    ["Contaminación", "Daño al aire, al agua o al suelo por basura, humo o químicos.", 3],
+    ["Necesidades básicas", "Alimento, agua, casa, salud y educación: lo que toda persona necesita para vivir bien.", 2],
+    ["Antepasados", "Personas de tu familia que vivieron antes que tú, como tus bisabuelos.", 2],
+    ["Migración", "Cuando una familia se va a vivir a otra ciudad o a otro país.", 3],
+    ["Votación", "Forma de decidir en grupo: cada quien elige y gana la opción con más votos.", 3],
+    ["Diversidad de familias", "Hay familias con mamá y papá, con abuelos, con un solo adulto o con tíos; todas merecen respeto.", 3]
   ],
   "x": [
     ["Diálogo", "Dos compañeros quieren el mismo columpio. En vez de pelear, hablan y se escuchan. ¿Qué usaron para resolverlo?"],
     ["Simulacro", "Suena la alarma y todos practican cómo salir en orden, aunque no hay peligro. ¿Qué están haciendo?"],
     ["Discriminación", "Un niño no deja jugar a otro porque habla una lengua indígena. ¿Qué está pasando?"],
     ["Reciclar", "Con botellas de plástico usadas, la escuela hace macetas nuevas. ¿Qué están haciendo?"],
-    ["Croquis", "Tu primo no sabe llegar a tu casa y le dibujas un mapa sencillo. ¿Qué hiciste?"]
+    ["Croquis", "Tu primo no sabe llegar a tu casa y le dibujas un mapa sencillo. ¿Qué hiciste?"],
+    ["Migración", "La familia de Pedro dejó Guatemala y se vino a vivir a México para trabajar. ¿Cómo se llama ese cambio de lugar?"]
   ]},
 "f3-hum": {"lv": "f3", "n": "Lo humano y lo comunitario", "e": "💛", "c": "#ffb3c1", "k": "it", "campo": "De lo Humano y lo Comunitario",
   "it": [
@@ -164,14 +192,21 @@
     ["Solidaridad", "Ayudar a quien lo necesita sin esperar nada a cambio.", 3],
     ["Postura", "Forma de sentarte con la espalda derecha para cuidar tu cuerpo.", 3],
     ["Hidratarse", "Tomar agua, sobre todo cuando hace calor o haces ejercicio.", 3],
-    ["Desayuno", "Primera comida del día; da energía para aprender.", 3]
+    ["Desayuno", "Primera comida del día; da energía para aprender.", 3],
+    ["Meta", "Algo que quieres lograr con esfuerzo, como aprender a andar en bicicleta.", 1],
+    ["Historia personal", "Lo que has vivido desde que naciste; la puedes contar con fotos y recuerdos.", 2],
+    ["Pertenencia", "Sentir que eres parte de tu familia, tu grupo y tu comunidad.", 2],
+    ["Tareas compartidas", "Labores de la casa que hacen juntos mujeres y hombres, niñas y niños.", 2],
+    ["Internet", "Red que conecta celulares y computadoras; úsala con un adulto y no compartas tus datos.", 3],
+    ["Mochila de emergencia", "Bolsa preparada con agua, linterna y copias de documentos por si hay un desastre.", 3]
   ],
   "x": [
     ["Lavarse las manos", "Acabas de jugar con tierra y vas a comer. ¿Qué debes hacer primero?"],
     ["Empatía", "Tu amiga está triste porque perdió su mascota y tú imaginas cómo se siente. ¿Qué estás mostrando?"],
     ["Desconocido", "Una persona que no conoces te ofrece dulces a la salida y te pide que la acompañes. ¿Cómo se le llama a esa persona?"],
     ["911", "Ves que sale humo de una casa. ¿A qué número deben llamar los adultos?"],
-    ["Calentamiento", "Antes de jugar futbol, el maestro pide mover suavemente brazos y piernas. ¿Qué están haciendo?"]
+    ["Calentamiento", "Antes de jugar futbol, el maestro pide mover suavemente brazos y piernas. ¿Qué están haciendo?"],
+    ["Mochila de emergencia", "Tu papá guarda junto a la puerta una bolsa con agua, comida enlatada y un silbato, lista por si hay un sismo. ¿Qué preparó?"]
   ]},
 "f3-eng": {"lv": "f3", "n": "Inglés", "e": "🐱", "c": "#c9b8ff", "k": "en", "campo": "Lenguajes",
   "it": [
@@ -249,7 +284,9 @@
     ["Carta formal", "Texto respetuoso para pedir algo a una autoridad.", 3],
     ["Párrafo", "Conjunto de oraciones que desarrollan una misma idea.", 3],
     ["Punto y aparte", "Signo que indica que termina un párrafo.", 3],
-    ["Coma", "Signo que separa los elementos de una lista.", 3]
+    ["Coma", "Signo que separa los elementos de una lista.", 3],
+    ["Fuente de información", "Libro, revista o página confiable donde buscas datos para una tarea.", 2],
+    ["Exposición", "Presentación oral de un tema frente al grupo, con apoyo de carteles o imágenes.", 2]
   ],
   "x": [
     ["Entrevista", "Quieres saber cómo era la escuela cuando tu abuela era niña y le preparas preguntas. ¿Qué vas a hacer?"],
@@ -270,7 +307,10 @@
     ["Conversiones", "1 m = 100 cm; 1 kg = 1,000 g; 1 h = 60 min."],
     ["Cubo", "Cuerpo geométrico con 6 caras cuadradas, 12 aristas y 8 vértices."],
     ["Ángulo recto", "Mide 90°, como la esquina de una hoja. Agudo: menos de 90°. Obtuso: entre 90° y 180°."],
-    ["Polígonos", "Pentágono: 5 lados. Hexágono: 6. Heptágono: 7. Octágono: 8."]
+    ["Polígonos", "Pentágono: 5 lados. Hexágono: 6. Heptágono: 7. Octágono: 8."],
+    ["Residuo", "Lo que sobra en una división: 23 ÷ 4 = 5 y sobran 3."],
+    ["Capacidad", "1 litro = 2 medios litros = 4 cuartos de litro."],
+    ["Decimales", "0.5 es mayor que 0.35, porque 50 centésimos son más que 35."]
   ]},
 "f4-cien": {"lv": "f4", "n": "Ciencias", "e": "🔬", "c": "#a8e6a1", "k": "it", "campo": "Saberes y Pensamiento Científico",
   "it": [
@@ -303,7 +343,10 @@
     ["Productor", "Ser vivo que fabrica su propio alimento, como las plantas.", 3],
     ["Consumidor", "Ser vivo que se alimenta de otros seres vivos.", 3],
     ["Descomponedor", "Organismo, como hongos y bacterias, que deshace restos de seres vivos.", 3],
-    ["Longitud", "Medida de lo largo de algo; se mide en metros.", 3]
+    ["Longitud", "Medida de lo largo de algo; se mide en metros.", 3],
+    ["Contaminación del aire", "La provocan el humo de autos y fábricas, y daña la salud.", 2],
+    ["Capacidad", "Cantidad de líquido que cabe en un recipiente; se mide en litros.", 2],
+    ["Deforestación", "Tala de bosques que deja sin hogar a muchos animales.", 3]
   ],
   "x": [
     ["Fusión", "Dejas una paleta de hielo al sol y en unos minutos es puro líquido. ¿Qué cambio ocurrió?"],
@@ -470,7 +513,11 @@
     ["Paráfrasis", "Decir con tus propias palabras lo que dice un texto.", 3],
     ["Prefijo", "Partícula al inicio de una palabra que cambia su significado, como des- en deshacer.", 3],
     ["Diversidad lingüística", "Variedad de lenguas de un país; en México se hablan 68 lenguas indígenas además del español.", 2],
-    ["Anuncio publicitario", "Mensaje que busca convencer al público de comprar algo o de actuar de cierta forma.", 1]
+    ["Anuncio publicitario", "Mensaje que busca convencer al público de comprar algo o de actuar de cierta forma.", 1],
+    ["Exposición oral", "Presentación de un tema frente al grupo, por ejemplo sobre el cuidado de la salud.", 1],
+    ["Infografía", "Texto que combina imágenes, datos y frases cortas para explicar un tema.", 2],
+    ["Solicitud", "Texto formal para pedir un servicio o un permiso a una institución.", 2],
+    ["Crónica", "Relato detallado de un suceso contado paso a paso, en el orden en que ocurrió.", 3]
   ],
   "x": [
     ["Opinión", "«La película de anoche fue la mejor del año.» ¿Qué tipo de afirmación es?"],
@@ -491,7 +538,8 @@
     ["Número primo", "Solo se divide entre 1 y entre sí mismo: 2, 3, 5, 7, 11…"],
     ["Volumen del prisma", "Largo × ancho × alto."],
     ["Ángulos del triángulo", "Siempre suman 180°."],
-    ["Plano cartesiano", "Un punto se escribe (x, y): primero lo horizontal y después lo vertical."]
+    ["Plano cartesiano", "Un punto se escribe (x, y): primero lo horizontal y después lo vertical."],
+    ["Cilindro y cono", "El cilindro tiene 2 bases circulares; el cono tiene 1 base y un vértice."]
   ]},
 "f5-cien": {"lv": "f5", "n": "Ciencias", "e": "🔬", "c": "#a8e6a1", "k": "it", "campo": "Saberes y Pensamiento Científico",
   "it": [
@@ -564,14 +612,20 @@
     ["Vulnerabilidad", "Condición que hace que una comunidad sufra más daño ante un peligro.", 3],
     ["Instituto Nacional Electoral", "Organismo que organiza las elecciones federales en México.", 3],
     ["Ambiente sano", "Derecho humano a vivir en un entorno limpio y sin contaminación.", 3],
-    ["Ejército Trigarante", "Su entrada a la Ciudad de México en 1821 consumó la Independencia.", 3]
+    ["Ejército Trigarante", "Su entrada a la Ciudad de México en 1821 consumó la Independencia.", 3],
+    ["Discriminación", "Trato injusto a una persona por su origen, su lengua, su aspecto o una discapacidad.", 1],
+    ["Mayas", "Civilización del sureste de México que usó el número cero y un calendario muy preciso.", 2],
+    ["Incas", "Civilización de los Andes con capital en Cuzco; construyeron Machu Picchu.", 2],
+    ["Antiguo Egipto", "Civilización a orillas del río Nilo que construyó pirámides y usó jeroglíficos.", 2],
+    ["Antigua Grecia", "Civilización donde nació la democracia, en la ciudad de Atenas.", 3]
   ],
   "x": [
     ["Poder Legislativo", "Diputados y senadores discuten y aprueban una nueva ley. ¿Qué poder está trabajando?"],
     ["Consumo sustentable", "Llevas tu propia bolsa al mercado y solo compras lo que vas a usar. ¿Qué practicas?"],
     ["Migración", "Una familia se muda de Oaxaca a Baja California para buscar trabajo. ¿Qué fenómeno es?"],
     ["Emiliano Zapata", "¿Qué líder del sur luchó para que los campesinos recuperaran sus tierras durante la Revolución?"],
-    ["Riesgo de desastre", "Una colonia construida a la orilla de un río que suele crecer podría inundarse. ¿Qué existe ahí?"]
+    ["Riesgo de desastre", "Una colonia construida a la orilla de un río que suele crecer podría inundarse. ¿Qué existe ahí?"],
+    ["Antigua Grecia", "En una ciudad de la Antigüedad los ciudadanos votaban en asambleas para decidir las leyes. ¿Qué civilización fue?"]
   ]},
 "f5-hum": {"lv": "f5", "n": "Lo humano y lo comunitario", "e": "💛", "c": "#ffb3c1", "k": "it", "campo": "De lo Humano y lo Comunitario",
   "it": [
@@ -604,7 +658,9 @@
     ["Empatía", "Comprender lo que siente otra persona.", 3],
     ["Interculturalidad", "Diálogo y respeto entre culturas distintas.", 3],
     ["Bienestar común", "Lo que beneficia a toda la comunidad.", 3],
-    ["Juego cooperativo", "Juego en el que todos colaboran para lograr un objetivo.", 3]
+    ["Juego cooperativo", "Juego en el que todos colaboran para lograr un objetivo.", 3],
+    ["Afecto", "Cariño que damos y recibimos, y que influye en cómo nos sentimos.", 1],
+    ["Vocación", "Interés por una actividad o profesión que te gustaría ejercer en el futuro.", 2]
   ],
   "x": [
     ["Datos personales", "Un desconocido en un juego en línea te pide tu dirección y el nombre de tu escuela. ¿Qué información te está pidiendo?"],
@@ -711,7 +767,9 @@
     ["Ángulos interiores", "En un polígono de n lados suman (n − 2) × 180°."],
     ["Mediana", "El valor central de los datos ordenados."],
     ["Descuento", "Precio × (100 − porcentaje) ÷ 100."],
-    ["Probabilidad", "Casos favorables entre casos posibles; va de 0 a 1."]
+    ["Probabilidad", "Casos favorables entre casos posibles; va de 0 a 1."],
+    ["Fracciones y decimales", "3/4 = 0.75, porque 3 ÷ 4 = 0.75."],
+    ["Sucesiones", "En 3, 7, 11, 15 cada término suma 4; el siguiente es 19."]
   ]},
 "f6-bio": {"lv": "f6", "n": "Biología", "e": "🧬", "c": "#a8e6a1", "k": "it", "campo": "Saberes y Pensamiento Científico",
   "it": [
@@ -744,14 +802,19 @@
     ["Reproducción sexual", "Unión de células sexuales de dos progenitores; genera variabilidad.", 3],
     ["Reproducción asexual", "Un solo progenitor genera descendencia idéntica.", 3],
     ["Antibiótico", "Medicamento que combate bacterias, no virus.", 3],
-    ["Homeostasis", "Mantenimiento del equilibrio interno del organismo.", 3]
+    ["Homeostasis", "Mantenimiento del equilibrio interno del organismo.", 3],
+    ["Ultraprocesados", "Productos industriales con muchos aditivos, azúcar, sal o grasa; su consumo frecuente se asocia con obesidad y diabetes.", 2],
+    ["Nutrición autótrofa", "Los organismos fabrican su propio alimento, como las plantas con la fotosíntesis.", 2],
+    ["Nutrición heterótrofa", "Los organismos obtienen su alimento de otros seres vivos, como los animales.", 2],
+    ["Herbolaria", "Uso tradicional de plantas medicinales, un saber de los pueblos originarios.", 3]
   ],
   "x": [
     ["Antibiótico", "Tienes una infección por bacterias y el médico receta un medicamento para eliminarlas. ¿Qué medicamento es?"],
     ["Insulina", "Una persona con diabetes necesita una hormona para controlar el azúcar en la sangre. ¿Cuál?"],
     ["Homeostasis", "Cuando hace calor sudas para bajar tu temperatura. ¿Qué mantiene tu cuerpo?"],
     ["Reproducción asexual", "Cortas un tallo de una planta, lo siembras y crece otra igual. ¿Qué tipo de reproducción es?"],
-    ["Selección natural", "En un bosque oscuro, las polillas oscuras sobreviven más que las claras porque las aves no las ven. ¿Qué mecanismo actúa?"]
+    ["Selección natural", "En un bosque oscuro, las polillas oscuras sobreviven más que las claras porque las aves no las ven. ¿Qué mecanismo actúa?"],
+    ["Ultraprocesados", "Unas papas fritas de bolsa con conservadores, colorantes y mucha sal. ¿A qué grupo de productos pertenecen?"]
   ]},
 "f6-fis": {"lv": "f6", "n": "Física", "e": "🧲", "c": "#9fd8ff", "k": "it", "campo": "Saberes y Pensamiento Científico",
   "it": [
@@ -784,14 +847,18 @@
     ["Año luz", "Distancia que recorre la luz en un año.", 3],
     ["Energía renovable", "Proviene de fuentes que se regeneran, como el Sol o el viento.", 3],
     ["Sistema Internacional", "Conjunto de unidades usado en la ciencia, como el metro y el kilogramo.", 3],
-    ["Movimiento rectilíneo uniforme", "Movimiento en línea recta a velocidad constante.", 3]
+    ["Movimiento rectilíneo uniforme", "Movimiento en línea recta a velocidad constante.", 3],
+    ["Hipótesis", "Explicación provisional que se pone a prueba con experimentos.", 1],
+    ["Modelo cinético de partículas", "La materia está formada por partículas en movimiento; al calentarla se mueven más rápido.", 2],
+    ["Variable", "Factor que cambias o mides en un experimento para ver qué efecto tiene.", 2]
   ],
   "x": [
     ["Inercia", "El camión frena de golpe y tu cuerpo se va hacia adelante. ¿Qué lo explica?"],
     ["Principio de Arquímedes", "Un barco de acero flota porque el agua lo empuja hacia arriba. ¿Qué principio lo explica?"],
     ["Energía potencial", "Una pelota está quieta en lo alto de una resbaladilla. ¿Qué energía tiene almacenada?"],
     ["Presión", "Los clavos tienen punta para que, con la misma fuerza, entren con más facilidad. ¿Qué magnitud aumenta en la punta?"],
-    ["Velocidad", "Un auto recorre 120 km en 2 horas. ¿Qué calculas al dividir 120 entre 2?"]
+    ["Velocidad", "Un auto recorre 120 km en 2 horas. ¿Qué calculas al dividir 120 entre 2?"],
+    ["Hipótesis", "Antes de experimentar, Ana escribe: «Si caliento el agua, el azúcar se disolverá más rápido». ¿Qué escribió?"]
   ]},
 "f6-qui": {"lv": "f6", "n": "Química", "e": "⚗️", "c": "#c9b8ff", "k": "it", "campo": "Saberes y Pensamiento Científico",
   "it": [
@@ -825,14 +892,18 @@
     ["Neutralización", "Reacción entre un ácido y una base que produce sal y agua.", 3],
     ["Caloría", "Unidad para medir la energía que aportan los alimentos.", 3],
     ["Concentración", "Cantidad de soluto en una cantidad dada de disolución.", 3],
-    ["Contaminante", "Sustancia que, a partir de cierta concentración, daña la salud o el ambiente.", 2]
+    ["Contaminante", "Sustancia que, a partir de cierta concentración, daña la salud o el ambiente.", 2],
+    ["Compuesto", "Sustancia formada por dos o más elementos unidos en proporción fija, como el agua.", 2],
+    ["Óxido-reducción", "Reacción química en la que una sustancia pierde electrones y otra los gana, como en una pila.", 3],
+    ["Modelo atómico", "Representación de cómo es el átomo; cambió con Dalton, Thomson, Rutherford y Bohr.", 3]
   ],
   "x": [
     ["Filtración", "Para preparar café, el agua pasa por un papel que retiene el polvo molido. ¿Qué método de separación es?"],
     ["Neutralización", "Un antiácido alivia el exceso de ácido en el estómago. ¿Qué reacción ocurre?"],
     ["Mezcla heterogénea", "Agitas agua con aceite y después se forman dos capas. ¿Qué tipo de mezcla es?"],
     ["Reacción química", "Una tableta efervescente en agua produce burbujas de un gas nuevo. ¿Qué ocurre?"],
-    ["Concentración", "Una limonada sabe más dulce porque pusiste más azúcar en la misma cantidad de agua. ¿Qué aumentó?"]
+    ["Concentración", "Una limonada sabe más dulce porque pusiste más azúcar en la misma cantidad de agua. ¿Qué aumentó?"],
+    ["Óxido-reducción", "Un clavo de hierro que quedó a la intemperie se cubre de una capa rojiza y quebradiza. ¿Qué tipo de reacción química ocurrió?"]
   ]},
 "f6-his": {"lv": "f6", "n": "Historia", "e": "📜", "c": "#ffd27a", "k": "it", "campo": "Ética, Naturaleza y Sociedades",
   "it": [
@@ -866,7 +937,10 @@
     ["Leyes de Reforma", "Separaron a la Iglesia y el Estado a mediados del siglo XIX.", 3],
     ["Tratados de Córdoba", "Documento de 1821 que reconoció la independencia de México.", 3],
     ["Muro de Berlín", "Su caída en 1989 simbolizó el final de la Guerra Fría.", 3],
-    ["Convención sobre los Derechos del Niño", "Tratado de la ONU de 1989 que reconoce los derechos de niñas, niños y adolescentes.", 3]
+    ["Convención sobre los Derechos del Niño", "Tratado de la ONU de 1989 que reconoce los derechos de niñas, niños y adolescentes.", 3],
+    ["Mesopotamia", "Región entre los ríos Tigris y Éufrates donde surgió la escritura cuneiforme.", 1],
+    ["Racismo", "Discriminación de personas por su color de piel o su origen étnico.", 2],
+    ["Exilio español", "Llegada a México de miles de refugiados de la Guerra Civil española a partir de 1939.", 3]
   ],
   "x": [
     ["Revolución Industrial", "Las máquinas de vapor y las fábricas cambiaron la forma de producir en Inglaterra. ¿Qué proceso histórico fue?"],
@@ -907,7 +981,9 @@
     ["Proyección cartográfica", "Método para representar la esfera terrestre en un plano.", 3],
     ["Conflicto territorial", "Disputa por el control de un territorio o de sus recursos.", 3],
     ["Sector secundario", "Actividades que transforman materias primas, como la industria.", 3],
-    ["Agua dulce", "Solo alrededor del 2.5 % del agua del planeta es de este tipo, y la mayor parte está congelada.", 2]
+    ["Agua dulce", "Solo alrededor del 2.5 % del agua del planeta es de este tipo, y la mayor parte está congelada.", 2],
+    ["Diversidad cultural", "Variedad de pueblos, lenguas y tradiciones que conviven en un país como México.", 1],
+    ["Seguridad alimentaria", "Cuando todas las personas tienen acceso a alimentos suficientes y nutritivos.", 3]
   ],
   "x": [
     ["Remesas", "Un señor trabaja en Estados Unidos y cada mes envía dinero a su familia en Michoacán. ¿Cómo se llama ese dinero?"],
@@ -947,14 +1023,61 @@
     ["Derecho a la salud", "Derecho a recibir atención médica y vivir en condiciones saludables.", 3],
     ["Juicio de amparo", "Protege a las personas contra actos de autoridad que violan sus derechos.", 3],
     ["Consulta popular", "Mecanismo para que la ciudadanía opine sobre temas de trascendencia nacional.", 3],
-    ["Cultura de la legalidad", "Respeto y cumplimiento voluntario de las leyes por parte de la sociedad.", 3]
+    ["Cultura de la legalidad", "Respeto y cumplimiento voluntario de las leyes por parte de la sociedad.", 3],
+    ["Protección de datos personales", "Derecho a decidir quién usa tu información personal y para qué.", 2],
+    ["Igualdad sustantiva", "Que mujeres y hombres tengan acceso real, no solo en la ley, a las mismas oportunidades.", 3],
+    ["Trata de personas", "Delito de engañar, captar o trasladar personas para explotarlas.", 3],
+    ["Organizaciones civiles", "Grupos de ciudadanos que trabajan sin fines de lucro por causas como la paz o los derechos humanos.", 3]
   ],
   "x": [
     ["Transparencia", "El municipio publica en internet cuánto gastó en arreglar las calles. ¿Qué principio cumple?"],
     ["Juicio de amparo", "Una persona considera que una autoridad violó sus derechos y pide protección a un juez federal. ¿Qué recurso usa?"],
     ["CNDH", "Quieres presentar una queja porque una autoridad federal no respetó los derechos de tu vecino. ¿A qué organismo acudes?"],
     ["Estereotipo de género", "Alguien opina que los hombres no deben llorar. ¿Qué está expresando?"],
-    ["Cultura de la legalidad", "Respetas el semáforo aunque no haya policía cerca. ¿Qué practicas?"]
+    ["Cultura de la legalidad", "Respetas el semáforo aunque no haya policía cerca. ¿Qué practicas?"],
+    ["Protección de datos personales", "Una app te pide ver tus contactos y tu ubicación aunque no los necesita, y decides negarlo. ¿Qué derecho ejerces?"]
+  ]},
+"f6-hum": {"lv": "f6", "n": "Lo humano y lo comunitario", "e": "🤸", "c": "#b8f0e0", "k": "it", "campo": "De lo Humano y lo Comunitario",
+  "it": [
+    ["Herramienta", "Objeto que amplía lo que puede hacer el cuerpo, como un martillo o unas tijeras.", 1],
+    ["Máquina", "Conjunto de piezas que transforma energía para hacer un trabajo, como una bicicleta.", 1],
+    ["Materia prima", "Material natural que se transforma para fabricar productos, como la madera o el algodón.", 1],
+    ["Autoconocimiento", "Reconocer tus emociones, gustos, fortalezas y áreas por mejorar.", 1],
+    ["Proyecto de vida", "Plan con metas personales, escolares y profesionales para tu futuro.", 1],
+    ["Resistencia", "Capacidad física de mantener un esfuerzo por largo tiempo, como correr varios minutos.", 1],
+    ["Flexibilidad", "Capacidad física de mover las articulaciones con amplitud, como al estirarte.", 1],
+    ["Calentamiento", "Ejercicios suaves que preparan el cuerpo antes de la actividad física.", 1],
+    ["Frecuencia cardiaca", "Número de latidos del corazón en un minuto; aumenta al hacer ejercicio.", 1],
+    ["Sueño", "Los adolescentes necesitan dormir entre 8 y 10 horas cada noche para estar sanos.", 1],
+    ["Proceso técnico", "Serie de pasos para transformar materiales en un producto, como hacer pan.", 2],
+    ["Innovación", "Cambio que mejora un producto o un proceso, como pasar de la vela al foco.", 2],
+    ["Dibujo técnico", "Representación con medidas y escala que sirve para fabricar un objeto.", 2],
+    ["Autorregulación", "Manejar tus emociones e impulsos para actuar de forma adecuada.", 2],
+    ["Escucha activa", "Prestar atención completa a quien habla, sin interrumpir, para comprender lo que dice.", 2],
+    ["Fuerza muscular", "Capacidad física para empujar, jalar o levantar objetos pesados.", 2],
+    ["Velocidad", "Capacidad física de moverse o reaccionar en el menor tiempo posible.", 2],
+    ["Juego limpio", "Respetar reglas, rivales y árbitros aunque vayas perdiendo.", 2],
+    ["Estilo de vida activo", "Moverse al menos 60 minutos al día en promedio y pasar menos tiempo sentado.", 2],
+    ["Situación de riesgo", "Circunstancia que puede dañar tu salud o tu seguridad, como subir al auto de un desconocido.", 2],
+    ["Sistema tecnológico", "Conjunto de personas, herramientas y procesos que trabajan juntos para un fin, como una panadería.", 3],
+    ["Impacto ambiental", "Efecto que una técnica o un producto tiene en la naturaleza, como la basura plástica.", 3],
+    ["Obsolescencia programada", "Cuando un producto se diseña para durar poco y obligar a reemplazarlo.", 3],
+    ["Sentimiento", "Estado afectivo más duradero que una emoción; surge al pensar en lo que nos pasó, como el rencor o la gratitud.", 3],
+    ["Asertividad", "Expresar lo que piensas y necesitas con respeto, sin agredir ni quedarte callado.", 3],
+    ["Pensamiento crítico", "Analizar la información y sus fuentes antes de creerla o compartirla.", 3],
+    ["Coordinación motriz", "Capacidad de mover varias partes del cuerpo a la vez con precisión, como al driblar un balón.", 3],
+    ["Estrategia", "Plan de juego que se ajusta a lo que hace el equipo contrario.", 3],
+    ["Factor de protección", "Algo que reduce la probabilidad de caer en conductas de riesgo, como una familia que escucha o practicar un deporte.", 3],
+    ["Presión de grupo", "Influencia de amigos o compañeros para que hagas algo que no quieres, como vapear o beber alcohol.", 3]
+  ],
+  "x": [
+    ["Innovación", "Un grupo de alumnos cambia el diseño de una mochila para que reparta mejor el peso. ¿Qué lograron?"],
+    ["Autorregulación", "Estás muy enojado por una mala calificación, respiras profundo y decides hablar después. ¿Qué habilidad usaste?"],
+    ["Resistencia", "En educación física corres 12 minutos sin detenerte. ¿Qué capacidad física trabajas?"],
+    ["Impacto ambiental", "Una fábrica tira residuos al río y los peces mueren. ¿Qué está causando la fábrica?"],
+    ["Presión de grupo", "Tus compañeros insisten en que pruebes un vapeador para que te acepten. ¿Cómo se llama ese tipo de influencia?"],
+    ["Factor de protección", "Valeria platica sus problemas con su mamá y tiene amigos que la apoyan; eso la ayuda a decir no al alcohol. ¿Qué representan su familia y sus amigos?"],
+    ["Materia prima", "Para hacer una mesa, un carpintero usa madera de pino. ¿Qué es la madera en ese proceso?"]
   ]},
 "f6-eng": {"lv": "f6", "n": "Inglés", "e": "💬", "c": "#c9b8ff", "k": "en", "campo": "Lenguajes",
   "it": [
