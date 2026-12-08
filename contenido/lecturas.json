@@ -1,0 +1,250 @@
+{
+"f3": [
+ {"id": "f3-semilla", "t": "La semilla de Lupita", "e": "🌱", "tipo": "Cuento",
+  "txt": "Lupita encontró una semilla en el patio de la escuela. La puso en un vaso con tierra y le echó un poco de agua.\nCada mañana llevaba el vaso a la ventana para que le diera el sol. Pasaron muchos días y no veía nada.\nUn lunes, Lupita gritó: «¡Miren, ya salió una hoja verde!». Sus amigos aplaudieron y decidieron sembrar más semillas para llenar el salón de plantas.",
+  "q": [
+   ["¿Dónde encontró Lupita la semilla?", "En el patio de la escuela", ["En su casa", "En el mercado", "En el parque"], "literal"],
+   ["¿Qué le echó Lupita a la semilla?", "Agua", ["Leche", "Arena", "Jugo"], "literal"],
+   ["¿Para qué llevaba el vaso a la ventana?", "Para que le diera el sol", ["Para que no se mojara", "Para esconderlo", "Para que se enfriara"], "literal"],
+   ["¿Qué día salió la hoja?", "El lunes", ["El viernes", "El domingo", "El miércoles"], "literal"],
+   ["¿Cómo se sintió Lupita cuando vio la hoja?", "Contenta", ["Triste", "Enojada", "Asustada"], "inferencia"],
+   ["¿Qué decidieron hacer sus amigos?", "Sembrar más semillas", ["Regalar la planta", "Comprar flores", "Tirar el vaso"], "literal"]
+  ]},
+ {"id": "f3-feria", "t": "Aviso: feria del libro", "e": "📚", "tipo": "Aviso",
+  "txt": "Aviso para las familias.\nEl viernes 14 habrá una feria del libro en la escuela, de 9 a 12 del día, en el patio principal.\nLas niñas y los niños podrán leer, cambiar cuentos y escuchar a un cuentacuentos.\nSi tienen un libro que ya leyeron, tráiganlo para cambiarlo por otro. ¡Los esperamos!",
+  "q": [
+   ["¿Qué día será la feria?", "El viernes 14", ["El lunes 14", "El viernes 4", "El sábado 15"], "literal"],
+   ["¿Dónde será la feria?", "En el patio principal", ["En la biblioteca de la ciudad", "En el salón de música", "En el mercado"], "literal"],
+   ["¿Para qué sirve este texto?", "Para avisar de un evento", ["Para contar un cuento", "Para dar una receta", "Para describir un animal"], "texto"],
+   ["¿Qué pueden hacer con un libro que ya leyeron?", "Cambiarlo por otro", ["Venderlo", "Tirarlo", "Pintarlo"], "literal"],
+   ["¿Quién contará cuentos?", "Un cuentacuentos", ["La directora", "Un payaso", "Un doctor"], "literal"],
+   ["¿A qué hora termina la feria?", "A las 12 del día", ["A las 9 de la mañana", "A las 3 de la tarde", "A las 10 de la mañana"], "inferencia"]
+  ]},
+ {"id": "f3-limon", "t": "Agua de limón", "e": "🍋", "tipo": "Instructivo",
+  "txt": "Necesitas: 1 litro de agua, 3 limones, 2 cucharadas de azúcar y una jarra.\nPasos:\n1. Lávate las manos.\n2. Pide a un adulto que parta los limones.\n3. Exprime los limones en la jarra.\n4. Agrega el agua y el azúcar.\n5. Mezcla con una cuchara hasta que el azúcar se disuelva.\n¡Listo! Sirve y disfruta.",
+  "q": [
+   ["¿Qué es lo primero que hay que hacer?", "Lavarse las manos", ["Exprimir los limones", "Agregar el azúcar", "Servir el agua"], "literal"],
+   ["¿Cuántos limones se necesitan?", "3", ["1", "2", "5"], "literal"],
+   ["¿Por qué un adulto debe partir los limones?", "Porque el cuchillo puede cortar", ["Porque los limones son caros", "Porque los niños no saben contar", "Porque así sabe más rico"], "inferencia"],
+   ["¿Qué tipo de texto es?", "Un instructivo", ["Un cuento", "Un poema", "Una carta"], "texto"],
+   ["¿Para qué se mezcla con la cuchara?", "Para que el azúcar se disuelva", ["Para que se enfríe", "Para que cambie de color", "Para que sepa salada"], "literal"],
+   ["¿Cuánta agua se usa?", "1 litro", ["3 litros", "Medio litro", "2 litros"], "literal"]
+  ]},
+ {"id": "f3-tlacuache", "t": "El tlacuache y la luna", "e": "🌙", "tipo": "Fábula",
+  "txt": "Un tlacuache presumido les decía a todos que podía tocar la luna. «Solo tengo que subir al árbol más alto», repetía.\nUna noche trepó y trepó, pero la luna seguía lejos. Una lechuza le dijo: «Desde aquí se ve más bonita, ¿no crees?».\nEl tlacuache miró el cielo lleno de estrellas y se quedó en silencio, disfrutando la vista.\nMoraleja: es mejor disfrutar lo que tenemos cerca que presumir lo que no podemos hacer.",
+  "q": [
+   ["¿Qué decía el tlacuache?", "Que podía tocar la luna", ["Que sabía volar", "Que era el más rápido", "Que no le gustaba la noche"], "literal"],
+   ["¿A dónde subió el tlacuache?", "Al árbol más alto", ["A una montaña", "A una casa", "A una nube"], "literal"],
+   ["¿Quién habló con el tlacuache?", "Una lechuza", ["Un perro", "Una tortuga", "Un niño"], "literal"],
+   ["¿Qué significa «presumido»?", "Que se cree más que los demás", ["Que es muy tímido", "Que tiene hambre", "Que es muy pequeño"], "vocabulario"],
+   ["¿Qué enseña la moraleja?", "A disfrutar lo que tenemos cerca", ["A tocar la luna", "A volar como la lechuza", "A no subir a los árboles"], "inferencia"],
+   ["¿Qué tipo de texto es?", "Una fábula", ["Una receta", "Un aviso", "Una noticia"], "texto"]
+  ]},
+ {"id": "f3-abuelo", "t": "Mi abuelo Chucho", "e": "👴", "tipo": "Descripción",
+  "txt": "Mi abuelo Chucho tiene el cabello blanco y un bigote que parece de algodón. Usa sombrero para cuidarse del sol.\nLe gusta sembrar maíz y frijol en su milpa.\nPor las tardes me cuenta cómo jugaba al trompo cuando era niño. Siempre dice que el mejor juguete es la imaginación.",
+  "q": [
+   ["¿Cómo es el cabello del abuelo?", "Blanco", ["Negro", "Rojo", "Café"], "literal"],
+   ["¿Para qué usa sombrero?", "Para cuidarse del sol", ["Para verse más alto", "Para guardar semillas", "Para dormir"], "literal"],
+   ["¿Qué siembra el abuelo en su milpa?", "Maíz y frijol", ["Papas y tomates", "Flores", "Naranjas"], "literal"],
+   ["¿A qué jugaba el abuelo cuando era niño?", "Al trompo", ["A los videojuegos", "Al béisbol", "A la lotería"], "literal"],
+   ["¿Qué hace este texto?", "Describe a una persona", ["Da instrucciones", "Avisa de un evento", "Cuenta una fábula"], "texto"],
+   ["Según el abuelo, ¿cuál es el mejor juguete?", "La imaginación", ["El trompo", "La pelota", "El celular"], "literal"]
+  ]},
+ {"id": "f3-arcoiris", "t": "Los colores del arcoíris", "e": "🌈", "tipo": "Texto informativo",
+  "txt": "El arcoíris aparece cuando la luz del sol atraviesa las gotas de lluvia. Por eso casi siempre lo vemos después de llover, con el sol a nuestra espalda.\nLa luz se separa en colores: rojo, naranja, amarillo, verde, azul, añil y violeta.\nEl arcoíris no se puede tocar porque no es un objeto: es luz.",
+  "q": [
+   ["¿Cuándo aparece el arcoíris?", "Cuando la luz del sol atraviesa gotas de lluvia", ["Cuando hace mucho frío", "Cuando es de noche", "Cuando hay viento fuerte"], "literal"],
+   ["¿Cuántos colores menciona el texto?", "7", ["5", "3", "10"], "literal"],
+   ["¿Por qué no se puede tocar el arcoíris?", "Porque es luz", ["Porque está muy alto", "Porque quema", "Porque es muy pequeño"], "literal"],
+   ["¿Qué color aparece primero en la lista?", "Rojo", ["Violeta", "Verde", "Azul"], "literal"],
+   ["¿Dónde debe estar el sol para ver el arcoíris?", "A nuestra espalda", ["Enfrente de nosotros", "Debajo de nosotros", "Escondido toda la tarde"], "literal"],
+   ["¿Para qué sirve este texto?", "Para explicar algo de la naturaleza", ["Para contar un chiste", "Para vender algo", "Para dar una orden"], "texto"]
+  ]}
+],
+"f4": [
+ {"id": "f4-ajolote", "t": "El ajolote, un tesoro de Xochimilco", "e": "🦎", "tipo": "Texto expositivo",
+  "txt": "El ajolote es un anfibio que vive de forma natural solo en los canales y lagos del sur de la Ciudad de México, como Xochimilco.\nA diferencia de otros anfibios, conserva toda su vida las branquias que tiene de pequeño; por eso parece llevar una corona de plumas en la cabeza.\nTiene una habilidad sorprendente: puede regenerar partes de su cuerpo, como una pata o la cola.\nHoy está en peligro de extinción porque el agua de los canales está contaminada y porque se introdujeron peces que se comen sus huevos. Cuidar el agua y no comprar ajolotes como mascota ayuda a protegerlo.",
+  "q": [
+   ["¿Dónde vive el ajolote de forma natural?", "En canales y lagos del sur de la Ciudad de México", ["En el mar", "En el desierto de Sonora", "En los ríos de Chiapas"], "literal"],
+   ["¿Qué habilidad sorprendente tiene?", "Puede regenerar partes de su cuerpo", ["Puede volar", "Cambia de color como el camaleón", "Vive sin agua"], "literal"],
+   ["¿Por qué está en peligro de extinción?", "Por el agua contaminada y los peces que se comen sus huevos", ["Porque hace mucho frío", "Porque los ajolotes no comen", "Porque viven demasiados años"], "literal"],
+   ["En el texto, «regenerar» significa…", "Volver a formar una parte perdida", ["Romper algo", "Dormir mucho", "Cambiar de lugar"], "vocabulario"],
+   ["¿Qué podemos hacer para protegerlo?", "Cuidar el agua y no comprarlo como mascota", ["Sacarlo de los canales", "Darle pan", "Llevarlo al mar"], "literal"],
+   ["¿Qué tipo de texto es?", "Expositivo, porque explica información", ["Un cuento, porque tiene personajes", "Una receta, porque tiene pasos", "Un poema, porque tiene rimas"], "texto"]
+  ]},
+ {"id": "f4-carta", "t": "Carta a la presidenta municipal", "e": "✉️", "tipo": "Carta formal",
+  "txt": "San Andrés, a 12 de marzo.\nPresidenta municipal:\nSomos alumnas y alumnos de cuarto grado, grupo B, de la escuela primaria de la colonia. Le escribimos porque el parque no tiene botes de basura y los columpios están rotos. Muchas niñas y niños ya no van a jugar ahí.\nLe pedimos que instale botes de basura y que repare los columpios. Nosotros nos comprometemos a organizar una jornada de limpieza cada mes.\nAtentamente,\nGrupo de cuarto B",
+  "q": [
+   ["¿A quién va dirigida la carta?", "A la presidenta municipal", ["A la maestra", "A las familias", "A un amigo"], "literal"],
+   ["¿Qué problema tiene el parque?", "No tiene botes de basura y los columpios están rotos", ["Está muy lejos", "Tiene demasiados árboles", "Está cerrado los domingos"], "literal"],
+   ["¿Qué piden los alumnos?", "Botes de basura y que reparen los columpios", ["Una alberca", "Un cine", "Más tarea"], "literal"],
+   ["¿A qué se comprometen los alumnos?", "A organizar una limpieza cada mes", ["A no ir al parque", "A pagar los columpios", "A cambiarse de escuela"], "literal"],
+   ["¿Por qué la carta termina con «Atentamente»?", "Porque es una despedida formal y respetuosa", ["Porque es una pregunta", "Porque es el título", "Porque es un saludo entre amigos"], "texto"],
+   ["¿Por qué es una carta formal?", "Porque se dirige con respeto a una autoridad", ["Porque cuenta un chiste", "Porque tiene dibujos", "Porque es muy corta"], "texto"]
+  ]},
+ {"id": "f4-volcanes", "t": "La leyenda de los volcanes", "e": "🌋", "tipo": "Leyenda",
+  "txt": "Cuenta una leyenda que una princesa llamada Iztaccíhuatl y un guerrero llamado Popocatépetl se querían mucho. Él partió a una guerra y prometió volver.\nUn rival mintió y dijo que el guerrero había muerto, y la princesa murió de tristeza.\nCuando Popocatépetl regresó, llevó a la princesa a lo alto de una montaña y se quedó a su lado con una antorcha encendida. Con el tiempo, los dos se convirtieron en volcanes.\nPor eso, dicen, el Popocatépetl todavía echa humo: es la antorcha que no se apaga.",
+  "q": [
+   ["¿Quiénes son los personajes principales?", "Iztaccíhuatl y Popocatépetl", ["Dos campesinos", "Un rey y un dragón", "Dos hermanos"], "literal"],
+   ["¿Por qué murió la princesa?", "De tristeza, porque le dijeron que el guerrero había muerto", ["Por una enfermedad", "En la guerra", "Por la erupción de un volcán"], "literal"],
+   ["¿Qué hizo Popocatépetl al regresar?", "Llevó a la princesa a una montaña y se quedó a su lado", ["Se fue a otra guerra", "Construyó un palacio", "Escribió una carta"], "literal"],
+   ["Según la leyenda, ¿por qué el volcán echa humo?", "Es la antorcha que no se apaga", ["Porque hace frío", "Porque cocina comida", "Porque está enojado"], "inferencia"],
+   ["¿Qué tipo de texto es?", "Una leyenda: explica algo real con una historia fantástica", ["Una noticia del día", "Un instructivo", "Un texto científico"], "texto"],
+   ["¿Qué frase muestra que es un relato tradicional?", "«Cuenta una leyenda»", ["«Atentamente»", "«Ingredientes»", "«Paso 1»"], "texto"]
+  ]},
+ {"id": "f4-playa", "t": "Niñas y niños limpian la playa", "e": "🏖️", "tipo": "Noticia",
+  "txt": "Veracruz, 5 de junio. Más de 200 estudiantes de primaria recogieron 350 kilos de basura en una playa durante el Día Mundial del Medio Ambiente.\nLa mayor parte fueron botellas de plástico, tapas y popotes. «Me sorprendió encontrar tantos popotes», dijo Sofía, de 9 años.\nLos organizadores explicaron que el plástico puede tardar cientos de años en degradarse y que muchos animales marinos se lo comen por error.\nAl final, las escuelas acordaron usar botellas reutilizables.",
+  "q": [
+   ["¿Qué día ocurrió la noticia?", "El 5 de junio", ["El 5 de julio", "El 15 de junio", "El 1 de mayo"], "literal"],
+   ["¿Cuánta basura recogieron?", "350 kilos", ["200 kilos", "35 kilos", "500 kilos"], "literal"],
+   ["¿Qué fue lo que más encontraron?", "Plástico: botellas, tapas y popotes", ["Papel", "Vidrio", "Restos de comida"], "literal"],
+   ["¿Por qué el plástico daña a los animales marinos?", "Porque se lo comen por error", ["Porque les da frío", "Porque los hace flotar", "Porque los alimenta"], "literal"],
+   ["¿Qué acordaron las escuelas?", "Usar botellas reutilizables", ["Cerrar la playa", "Comprar más popotes", "No volver a la playa"], "literal"],
+   ["¿Para qué sirven las comillas en «Me sorprendió encontrar tantos popotes»?", "Para mostrar las palabras exactas de alguien", ["Para marcar una pregunta", "Para escribir un título", "Para hacer una lista"], "texto"]
+  ]},
+ {"id": "f4-abejas", "t": "Las abejas, pequeñas trabajadoras", "e": "🐝", "tipo": "Texto expositivo",
+  "txt": "Las abejas visitan las flores para alimentarse de néctar. Mientras lo hacen, el polen se pega a su cuerpo y lo llevan de una flor a otra.\nGracias a eso, muchas plantas pueden formar frutos y semillas. A este proceso se le llama polinización.\nSi las abejas desaparecieran, habría menos frutas y verduras.\nAlgunos insecticidas y la pérdida de flores silvestres las afectan; por eso es importante sembrar plantas con flor y no usar venenos en los jardines.",
+  "q": [
+   ["¿Para qué visitan las abejas las flores?", "Para alimentarse de néctar", ["Para dormir", "Para esconderse de la lluvia", "Para hacer su nido"], "literal"],
+   ["¿Cómo se llama el proceso de llevar polen de flor en flor?", "Polinización", ["Fotosíntesis", "Evaporación", "Digestión"], "vocabulario"],
+   ["¿Qué pasaría si las abejas desaparecieran?", "Habría menos frutas y verduras", ["Habría más flores", "Llovería más", "Habría más miel"], "inferencia"],
+   ["¿Qué afecta a las abejas?", "Los insecticidas y la pérdida de flores silvestres", ["El sol", "Las nubes", "El agua limpia"], "literal"],
+   ["¿Qué relación explica principalmente el texto?", "De causa y consecuencia", ["Un orden de pasos para cocinar", "Una conversación entre amigos", "Una rima"], "texto"],
+   ["¿Qué recomienda el texto?", "Sembrar plantas con flor y no usar venenos", ["Alejar a las abejas", "Cortar las flores", "Comprar miel"], "literal"]
+  ]},
+ {"id": "f4-sinluz", "t": "Una noche sin luz", "e": "🕯️", "tipo": "Cuento",
+  "txt": "Esa noche se fue la luz en todo el edificio. Mateo buscó una linterna mientras su hermana Ana encendía una vela con ayuda de su mamá.\nSin televisión ni internet, la familia se sentó en la sala. Su papá sacó una guitarra empolvada y empezó a cantar canciones de cuando era joven.\nAl principio Mateo estaba aburrido, pero terminó riendo con Ana, que hacía figuras con las sombras de sus manos.\nCuando volvió la luz, nadie quiso prender la tele.",
+  "q": [
+   ["¿Qué pasó esa noche?", "Se fue la luz en el edificio", ["Hubo un temblor", "Llegó una visita", "Se descompuso la estufa"], "literal"],
+   ["¿Qué hacía Ana con sus manos?", "Figuras con sombras", ["Un dibujo con pintura", "Una carta", "Un pastel"], "literal"],
+   ["¿Cómo se sentía Mateo al principio?", "Aburrido", ["Feliz", "Orgulloso", "Enojado con su papá"], "literal"],
+   ["¿Qué quiere decir que la guitarra estaba «empolvada»?", "Que no se había usado en mucho tiempo", ["Que era nueva", "Que estaba rota", "Que era de juguete"], "vocabulario"],
+   ["¿Por qué nadie quiso prender la tele al final?", "Porque se divirtieron juntos sin ella", ["Porque la tele se rompió", "Porque no había programas", "Porque ya se habían dormido"], "inferencia"],
+   ["¿Quién ayudó a Ana a encender la vela?", "Su mamá", ["Su papá", "Mateo", "Una vecina"], "literal"]
+  ]}
+],
+"f5": [
+ {"id": "f5-resena", "t": "Reseña: La brújula de Citlali", "e": "🧭", "tipo": "Reseña",
+  "txt": "La brújula de Citlali es una novela juvenil que narra la aventura de una niña que encuentra una brújula muy especial: no apunta al norte, sino a lo que ella más necesita encontrar.\nCon esa brújula recorre su pueblo en busca de su perro perdido y, en el camino, descubre las historias de sus vecinos.\nLo mejor del libro es que mezcla la fantasía con escenas cotidianas muy reales, como el mercado o la feria. Sin embargo, algunos capítulos del final se sienten apresurados.\nLa recomiendo a lectores de 10 a 13 años a quienes les gusten las historias de misterio con un toque mágico.",
+  "q": [
+   ["¿Qué tiene de especial la brújula?", "Apunta a lo que la protagonista más necesita encontrar", ["Apunta siempre al norte", "Habla con los animales", "Brilla en la oscuridad"], "literal"],
+   ["¿Qué opinión positiva da la reseña?", "Mezcla la fantasía con escenas cotidianas reales", ["Tiene muchas fotografías", "Es muy corta", "Tiene un final triste"], "literal"],
+   ["¿Qué crítica hace la reseña?", "Algunos capítulos del final se sienten apresurados", ["Es aburrido de principio a fin", "Tiene errores de ortografía", "Los personajes no tienen nombre"], "literal"],
+   ["¿Qué expresión introduce la crítica negativa?", "«Sin embargo»", ["«Además»", "«Por ejemplo»", "«Primero»"], "texto"],
+   ["¿Para qué sirve una reseña?", "Para describir una obra y dar una opinión sobre ella", ["Para dar instrucciones", "Para vender comida", "Para informar una noticia del día"], "texto"],
+   ["¿A quién recomienda el libro la reseña?", "A lectores de 10 a 13 años", ["A bebés", "Solo a personas adultas", "A nadie"], "literal"]
+  ]},
+ {"id": "f5-uniforme", "t": "¿Uniforme escolar: sí o no?", "e": "👕", "tipo": "Texto argumentativo",
+  "txt": "Algunas personas piensan que el uniforme escolar debería desaparecer. Argumentan que limita la expresión personal y que representa un gasto extra para las familias.\nOtras opinan lo contrario: el uniforme evita la competencia por la ropa de marca, ayuda a identificar a los alumnos en las salidas escolares y facilita vestirse por las mañanas.\nEn mi opinión, el uniforme es útil, pero las escuelas deberían permitir opciones más cómodas, como pants y tenis, y apoyar a las familias que no pueden comprarlo. Así se combinan la igualdad y la comodidad.",
+  "q": [
+   ["¿Cuál es la postura del autor?", "El uniforme es útil, pero con opciones cómodas y apoyo a las familias", ["El uniforme debe desaparecer", "Los alumnos deben vestir de gala", "No da ninguna opinión"], "inferencia"],
+   ["¿Qué argumento dan quienes están en contra del uniforme?", "Limita la expresión personal y es un gasto extra", ["Facilita vestirse por las mañanas", "Ayuda en las salidas escolares", "Evita la competencia por la ropa"], "literal"],
+   ["¿Qué argumento dan quienes están a favor del uniforme?", "Evita la competencia por la ropa de marca", ["Es un gasto extra", "Limita la expresión personal", "Es incómodo"], "literal"],
+   ["¿Qué frase indica la opinión del autor?", "«En mi opinión…»", ["«Algunas personas piensan…»", "«Otras opinan…»", "«Argumentan que…»"], "texto"],
+   ["¿Qué tipo de texto es?", "Argumentativo", ["Instructivo", "Narrativo", "Poema"], "texto"],
+   ["¿Qué propone el autor para las familias que no pueden comprar el uniforme?", "Que las escuelas las apoyen", ["Que los alumnos no vayan a la escuela", "Que compren ropa de marca", "Que nadie use uniforme"], "literal"]
+  ]},
+ {"id": "f5-leona", "t": "Leona Vicario", "e": "✒️", "tipo": "Biografía",
+  "txt": "Leona Vicario nació en la Ciudad de México en 1789. Durante la guerra de Independencia apoyó a los insurgentes: les enviaba dinero, medicinas y mensajes en clave con información importante.\nEn 1813 fue descubierta y encarcelada, pero logró escapar con ayuda de otros insurgentes.\nSe casó con Andrés Quintana Roo, también defensor de la Independencia. Más tarde escribió en periódicos y defendió que las mujeres podían participar en la vida pública.\nMurió en 1842. Hoy sus restos descansan en la Columna de la Independencia y se le reconoce como Benemérita Madre de la Patria.",
+  "q": [
+   ["¿En qué año nació Leona Vicario?", "En 1789", ["En 1810", "En 1842", "En 1813"], "literal"],
+   ["¿Cómo apoyó a los insurgentes?", "Con dinero, medicinas y mensajes en clave", ["Peleando en barcos", "Escribiendo canciones", "Gobernando el país"], "literal"],
+   ["¿Qué pasó en 1813?", "Fue descubierta y encarcelada, pero escapó", ["Nació en la Ciudad de México", "Fue presidenta del país", "Terminó la Independencia"], "literal"],
+   ["¿Qué defendió en los periódicos?", "Que las mujeres podían participar en la vida pública", ["Que no hubiera escuelas", "Que volviera el virreinato", "Que se prohibieran los periódicos"], "literal"],
+   ["¿Qué tipo de texto es?", "Una biografía", ["Una fábula", "Un instructivo", "Una reseña"], "texto"],
+   ["¿Qué significa «mensajes en clave»?", "Mensajes escritos de forma secreta", ["Mensajes muy largos", "Mensajes cantados", "Mensajes para niños"], "vocabulario"]
+  ]},
+ {"id": "f5-agua", "t": "El agua que no vemos", "e": "💧", "tipo": "Texto explicativo",
+  "txt": "Cuando pensamos en el agua que usamos, imaginamos la regadera o la llave del lavabo. Pero también hay agua escondida en lo que comemos y usamos: se necesita agua para cultivar el algodón de una playera, para alimentar a los animales que dan carne y para fabricar papel.\nA esa cantidad total se le llama huella hídrica. Por ejemplo, producir un kilo de carne de res requiere mucha más agua que producir un kilo de verduras.\nConocer la huella hídrica ayuda a tomar decisiones: reparar fugas, reutilizar la ropa y evitar desperdiciar comida también es cuidar el agua.",
+  "q": [
+   ["¿Qué es la huella hídrica?", "La cantidad total de agua usada para producir lo que consumimos", ["El agua que cae cuando llueve", "La marca que deja el agua en el piso", "El agua del mar"], "vocabulario"],
+   ["¿Qué ejemplo de agua escondida da el texto?", "El agua para cultivar el algodón de una playera", ["El agua de una alberca", "El agua de los ríos", "El agua de la lluvia"], "literal"],
+   ["Según el texto, ¿qué requiere más agua?", "Producir un kilo de carne de res", ["Producir un kilo de verduras", "Las dos cosas por igual", "Llenar un vaso"], "literal"],
+   ["¿Qué acción ayuda a cuidar el agua según el texto?", "Evitar desperdiciar comida", ["Comprar más ropa", "Bañarse más tiempo", "Tirar el papel"], "literal"],
+   ["¿Cuál es la idea principal?", "También usamos agua de forma escondida en lo que comemos y usamos", ["El agua solo se usa en la regadera", "La carne no necesita agua", "Las playeras se hacen de plástico"], "inferencia"],
+   ["¿Qué tipo de texto es?", "Explicativo", ["Narrativo", "Poético", "Instructivo"], "texto"]
+  ]},
+ {"id": "f5-guelaguetza", "t": "Crónica de la Guelaguetza escolar", "e": "🪶", "tipo": "Crónica",
+  "txt": "El viernes, desde temprano, el patio se llenó de color. A las 8 llegaron las familias con canastas de comida típica.\nA las 9 abrió el festival el grupo de sexto, que bailó la Danza de la Pluma con penachos de papel hechos en la clase de Artes.\nDespués, quinto A presentó las chilenas de la Costa; los pañuelos blancos volaban mientras la banda tocaba.\nA media mañana compartimos tlayudas, tamales y agua de horchata. Al final, la directora agradeció a todos y explicó que «guelaguetza» significa ayuda mutua o compartir.",
+  "q": [
+   ["¿A qué hora abrió el festival?", "A las 9", ["A las 8", "A las 12", "A las 10"], "literal"],
+   ["¿Qué grupo bailó la Danza de la Pluma?", "El grupo de sexto", ["Quinto A", "Los maestros", "Las familias"], "literal"],
+   ["¿En qué orden cuenta los hechos la crónica?", "En el orden en que ocurrieron", ["Del final al principio", "Sin ningún orden", "Por orden alfabético"], "texto"],
+   ["¿Qué significa «guelaguetza» según el texto?", "Ayuda mutua o compartir", ["Fiesta de la pluma", "Comida típica", "Baile de la costa"], "vocabulario"],
+   ["¿Qué compartieron a media mañana?", "Tlayudas, tamales y agua de horchata", ["Pizza y refresco", "Sopa y pan", "Tacos y café"], "literal"],
+   ["¿Qué palabras ayudan a seguir el tiempo en la crónica?", "«A las 8», «después», «al final»", ["«Sin embargo», «aunque»", "«Por ejemplo», «es decir»", "«En mi opinión»"], "texto"]
+  ]},
+ {"id": "f5-falsas", "t": "Cuidado con las noticias falsas", "e": "📱", "tipo": "Texto informativo",
+  "txt": "En internet circulan noticias falsas que parecen reales. Suelen tener títulos exagerados, como «¡Increíble!» o «¡Lo que no quieren que sepas!», y piden que las compartas de inmediato.\nAntes de reenviar un mensaje, conviene hacerse tres preguntas: ¿quién lo publicó?, ¿aparece en otros medios confiables?, ¿la fecha es reciente?\nSi no puedes responderlas, mejor no lo compartas. Difundir información falsa puede causar miedo, burlas o decisiones equivocadas, por ejemplo, sobre la salud.",
+  "q": [
+   ["¿Qué características suelen tener las noticias falsas?", "Títulos exagerados y piden compartirlas de inmediato", ["Siempre dicen quién las escribió", "Son muy aburridas", "Solo aparecen en libros"], "literal"],
+   ["¿Qué conviene revisar antes de reenviar un mensaje?", "Quién lo publicó, si aparece en otros medios y su fecha", ["Si tiene muchos emojis", "Si es muy largo", "Si tiene fotos bonitas"], "literal"],
+   ["¿Qué puede pasar si se difunde información falsa?", "Puede causar miedo, burlas o decisiones equivocadas", ["No pasa nada", "Mejora la salud", "Se aprende más rápido"], "literal"],
+   ["¿Cuál es el propósito del texto?", "Enseñar a identificar noticias falsas", ["Vender un celular", "Contar un cuento de terror", "Dar una receta"], "texto"],
+   ["Si no puedes responder las tres preguntas, ¿qué recomienda el texto?", "No compartir el mensaje", ["Compartirlo dos veces", "Cambiarle el título", "Borrar la fecha"], "literal"],
+   ["¿Qué palabra significa lo mismo que «difundir»?", "Propagar", ["Esconder", "Borrar", "Olvidar"], "vocabulario"]
+  ]}
+],
+"f6": [
+ {"id": "f6-biblioteca", "t": "Bibliotecas humanas en la escuela", "e": "🗣️", "tipo": "Artículo de opinión",
+  "txt": "En algunas ciudades del mundo existen las llamadas bibliotecas humanas: en lugar de pedir prestado un libro, puedes conversar durante media hora con una persona que cuenta su experiencia, por ejemplo, alguien que migró, una persona con discapacidad o un bombero.\nCreo que nuestras secundarias deberían adoptar esta idea. Primero, porque escuchar historias reales combate los prejuicios mejor que cualquier discurso. Segundo, porque desarrolla habilidades que casi no practicamos en la escuela, como preguntar con respeto y escuchar sin interrumpir.\nHabrá quien diga que no hay tiempo en el calendario escolar; sin embargo, bastaría con una jornada por semestre. Una conversación puede cambiar más que cien carteles.",
+  "q": [
+   ["¿Qué es una biblioteca humana según el texto?", "Un espacio donde conversas con personas que cuentan su experiencia", ["Una biblioteca con libros sobre el cuerpo humano", "Un club de lectura en línea", "Una biblioteca que solo presta libros a personas"], "literal"],
+   ["¿Cuál es la tesis del autor?", "Las secundarias deberían adoptar las bibliotecas humanas", ["Las bibliotecas deberían cerrar", "Los carteles son la mejor forma de aprender", "No hay tiempo para conversar"], "inferencia"],
+   ["¿Qué contraargumento menciona el autor?", "Que no hay tiempo en el calendario escolar", ["Que los libros son caros", "Que las personas mienten", "Que nadie quiere hablar"], "literal"],
+   ["¿Cómo responde el autor a ese contraargumento?", "Propone una jornada por semestre", ["Dice que no importa", "Pide quitar materias", "Cambia de tema"], "literal"],
+   ["¿Qué función cumplen «Primero» y «Segundo»?", "Ordenan los argumentos", ["Introducen ejemplos de oficios", "Marcan la conclusión", "Plantean una pregunta"], "texto"],
+   ["¿Qué recurso usa la frase final «Una conversación puede cambiar más que cien carteles»?", "Una comparación que refuerza la conclusión", ["Una pregunta retórica", "Una cita textual de un experto", "Un dato estadístico"], "texto"]
+  ]},
+ {"id": "f6-microplasticos", "t": "Microplásticos: el problema que no se ve", "e": "🔬", "tipo": "Divulgación científica",
+  "txt": "Los microplásticos son fragmentos de plástico de menos de cinco milímetros. Algunos se fabrican así, como las microesferas que se usaban en ciertos exfoliantes, y otros se forman cuando objetos más grandes, como botellas o redes de pesca, se rompen por el sol y el oleaje.\nSe han encontrado en el océano profundo, en la nieve de las montañas y en el agua potable. Como son tan pequeños, los animales los ingieren con facilidad y pueden pasar por la cadena alimentaria.\nLos científicos todavía estudian sus efectos en la salud humana. Mientras tanto, reducir el uso de plásticos de un solo uso y mejorar el reciclaje son medidas que disminuyen su producción.",
+  "q": [
+   ["¿Qué tamaño tienen los microplásticos?", "Menos de cinco milímetros", ["Más de un metro", "Exactamente un centímetro", "El tamaño de una botella"], "literal"],
+   ["¿Cómo se forman algunos microplásticos?", "Cuando objetos grandes se rompen por el sol y el oleaje", ["Cuando se congela el agua", "Cuando crecen las algas", "Cuando llueve en la ciudad"], "literal"],
+   ["¿Dónde se han encontrado?", "En el océano profundo, la nieve de las montañas y el agua potable", ["Solo en las playas", "Solo en las fábricas", "En ningún lugar todavía"], "literal"],
+   ["¿Qué dice el texto sobre sus efectos en la salud humana?", "Que todavía se estudian", ["Que ya se sabe que no hacen nada", "Que curan enfermedades", "Que solo afectan a los peces"], "literal"],
+   ["¿Qué significa «ingieren»?", "Que se los comen o los tragan", ["Que los esquivan", "Que los fabrican", "Que los reciclan"], "vocabulario"],
+   ["¿Por qué es un texto de divulgación científica?", "Explica un tema científico con lenguaje accesible", ["Narra una aventura inventada", "Expresa sentimientos con rima", "Da órdenes a un grupo"], "texto"]
+  ]},
+ {"id": "f6-madrugada", "t": "Ciudad de madrugada", "e": "🌆", "tipo": "Poema",
+  "txt": "La ciudad bosteza a las cinco,\nse despereza en los faroles,\ny el primer camión, como un gato gris,\nronronea en la esquina.\nLas ventanas abren sus párpados de luz;\nel pan, recién nacido, perfuma la calle.\nYo camino despacio,\npara no despertar del todo al día.",
+  "q": [
+   ["¿Qué figura retórica hay en «La ciudad bosteza»?", "Personificación", ["Hipérbole", "Onomatopeya", "Aliteración"], "texto"],
+   ["«El primer camión, como un gato gris» es un ejemplo de…", "Símil o comparación", ["Metáfora sin nexo", "Hipérbaton", "Anáfora"], "texto"],
+   ["¿Qué momento del día describe el poema?", "La madrugada", ["El mediodía", "La medianoche", "La tarde"], "inferencia"],
+   ["¿Qué significa «Las ventanas abren sus párpados de luz»?", "Que se encienden las luces de las casas", ["Que se rompen las ventanas", "Que llueve fuerte", "Que cierran las tiendas"], "inferencia"],
+   ["¿Qué sentido evoca «el pan, recién nacido, perfuma la calle»?", "El olfato", ["El oído", "El tacto", "La vista"], "inferencia"],
+   ["¿Qué actitud tiene la voz poética?", "Tranquila: disfruta el amanecer sin prisa", ["Enojada por el ruido", "Triste por la ciudad", "Apurada por llegar"], "inferencia"]
+  ]},
+ {"id": "f6-vulcanologa", "t": "Entrevista a una vulcanóloga", "e": "🌋", "tipo": "Entrevista",
+  "txt": "—¿Qué hace una vulcanóloga?\n—Estudia los volcanes para entender cómo funcionan y anticipar erupciones. En México vigilamos, por ejemplo, al Popocatépetl con sismógrafos, cámaras y mediciones de gases.\n—¿Se puede predecir una erupción?\n—No con fecha y hora exactas, pero sí detectamos señales: pequeños sismos, cambios en los gases o la deformación del volcán. Por eso existe el semáforo de alerta volcánica, que informa a la población si debe prepararse.\n—¿Qué consejo le darías a las y los jóvenes?\n—Que pregunten siempre «¿cómo lo sabemos?». La ciencia no es memorizar datos: es aprender a buscar pruebas.",
+  "q": [
+   ["¿Qué estudia una vulcanóloga?", "Los volcanes, para entender cómo funcionan y anticipar erupciones", ["Los océanos", "Las estrellas", "Los dinosaurios"], "literal"],
+   ["¿Se puede predecir una erupción con fecha y hora exactas?", "No, pero se detectan señales", ["Sí, siempre", "Solo en invierno", "Solo con cámaras"], "literal"],
+   ["¿Qué señales pueden anunciar una erupción?", "Pequeños sismos, cambios en los gases y deformación del volcán", ["Lluvias fuertes", "Vientos del norte", "Eclipses de sol"], "literal"],
+   ["¿Para qué sirve el semáforo de alerta volcánica?", "Para informar a la población si debe prepararse", ["Para ordenar el tráfico", "Para medir la temperatura", "Para anunciar fiestas"], "literal"],
+   ["¿Qué indican los guiones largos (—) del texto?", "Lo que dice cada persona en la entrevista", ["Una lista de compras", "Fechas importantes", "Los títulos"], "texto"],
+   ["¿Qué idea de la ciencia transmite la entrevistada?", "Aprender a buscar pruebas, no solo memorizar datos", ["Memorizar fechas", "Creer todo lo que se lee", "Evitar las preguntas"], "inferencia"]
+  ]},
+ {"id": "f6-voto", "t": "El voto de las mujeres en México", "e": "🗳️", "tipo": "Texto histórico",
+  "txt": "Durante décadas, las mujeres mexicanas lucharon para que se reconociera su derecho a votar. Desde principios del siglo XX, activistas como Hermila Galindo exigieron igualdad en congresos y periódicos.\nEn 1947 las mujeres pudieron votar y ser votadas en elecciones municipales. Seis años después, el 17 de octubre de 1953, se reformó la Constitución para reconocer el voto de las mujeres en todo el país, y en 1955 votaron por primera vez en una elección federal.\nEste derecho no fue un regalo: fue resultado de organización, debate y perseverancia.",
+  "q": [
+   ["¿Qué ocurrió en 1947?", "Las mujeres pudieron votar y ser votadas en elecciones municipales", ["Se reformó la Constitución para el voto federal", "Votaron por primera vez en una elección federal", "Terminó la Revolución"], "literal"],
+   ["¿En qué fecha se reformó la Constitución para reconocer el voto de las mujeres?", "El 17 de octubre de 1953", ["El 3 de julio de 1955", "El 5 de febrero de 1917", "El 16 de septiembre de 1810"], "literal"],
+   ["¿Cuándo votaron por primera vez en una elección federal?", "En 1955", ["En 1947", "En 1953", "En 1917"], "literal"],
+   ["¿Qué activista menciona el texto?", "Hermila Galindo", ["Leona Vicario", "Frida Kahlo", "Sor Juana Inés de la Cruz"], "literal"],
+   ["¿Qué quiere decir «este derecho no fue un regalo»?", "Que se logró gracias a la lucha organizada", ["Que se compró", "Que todavía no existe", "Que lo concedió un rey"], "inferencia"],
+   ["¿Cómo está organizada la información?", "En orden cronológico", ["Por orden alfabético", "Como una receta", "Como un diálogo"], "texto"]
+  ]},
+ {"id": "f6-sueno", "t": "Mitos y realidades del sueño adolescente", "e": "😴", "tipo": "Divulgación científica",
+  "txt": "Durante la adolescencia el reloj biológico cambia: el cuerpo produce melatonina, la hormona que da sueño, más tarde que en la infancia. Por eso a muchos adolescentes les cuesta dormirse temprano.\nSin embargo, siguen necesitando entre 8 y 10 horas de sueño. Dormir poco afecta la memoria, el estado de ánimo y la concentración en clase.\nUn error común es pensar que el sueño perdido se recupera por completo durmiendo mucho el fin de semana; en realidad, cambiar tanto el horario desajusta todavía más el reloj biológico.\nApagar las pantallas una hora antes de dormir y mantener horarios regulares ayuda a descansar mejor.",
+  "q": [
+   ["¿Por qué a muchos adolescentes les cuesta dormirse temprano?", "Porque su cuerpo produce melatonina más tarde", ["Porque nunca tienen sueño", "Porque cenan mucho", "Porque hace calor"], "literal"],
+   ["¿Cuántas horas de sueño necesitan los adolescentes?", "Entre 8 y 10", ["Entre 4 y 5", "Exactamente 12", "Entre 6 y 7"], "literal"],
+   ["¿Qué es la melatonina?", "La hormona que da sueño", ["Una vitamina de la fruta", "Un músculo del ojo", "Un tipo de pantalla"], "vocabulario"],
+   ["¿Qué mito desmiente el texto?", "Que el sueño perdido se recupera por completo el fin de semana", ["Que dormir es importante", "Que las pantallas existen", "Que la adolescencia es una etapa de cambios"], "inferencia"],
+   ["¿Qué recomienda el texto?", "Apagar las pantallas una hora antes y mantener horarios regulares", ["Dormir solo los fines de semana", "Tomar refresco antes de dormir", "Estudiar toda la noche"], "literal"],
+   ["¿Qué conector introduce una idea contraria a la anterior?", "«Sin embargo»", ["«Por eso»", "«Durante»", "«Un error común»"], "texto"]
+  ]}
+]
+}

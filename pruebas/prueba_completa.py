@@ -302,6 +302,46 @@ async def main():
         await pg.wait_for_timeout(2200)
         check(await pg.evaluate("__letrix.G.qi") == antes + 1, 'se puede responder con las teclas 1 a 4')
 
+        # 13. Lecturas de comprensión y prueba de ubicación
+        await pg.click('#quit')
+        await pg.wait_for_timeout(200)
+        salir = pg.locator('#mBtns button', has_text='Salir')
+        if await salir.count():
+            await salir.click()
+        await pg.click('[data-go="home"]')
+        await pg.click('#lectBtn')
+        n_lect = await pg.locator('.lcard').count()
+        await pg.locator('.lcard').first.click()
+        await pg.click('#lGo')
+        await pg.wait_for_timeout(300)
+        for _ in range(4):
+            i = await pg.evaluate("__letrix.G.cur.opts.indexOf(__letrix.G.cur.ans)")
+            await pg.click(f'#stage .opts button[data-i="{i}"]')
+            await pg.wait_for_timeout(1000)
+        await pg.wait_for_timeout(500)
+        estrellas = await pg.evaluate("Object.values(__letrix.P.lect||{})")
+        check(n_lect >= 6 and estrellas == [3], f'las lecturas se leen, se responden y guardan sus estrellas ({n_lect} textos)')
+        await pg.locator('#mBtns button').last.click()
+        await pg.click('[data-go="home"]')
+        bloque = await pg.evaluate("Object.keys(__letrix.B).find(k=>__letrix.B[k].lv===__letrix.P.lvl&&__letrix.B[k].k==='it'&&!(__letrix.P.p[k]))")
+        await pg.click(f'[data-b="{bloque}"]')
+        await pg.click('#placeBtn')
+        await pg.locator('#mBtns button').first.click()
+        await pg.wait_for_timeout(300)
+        for _ in range(40):
+            if await pg.is_visible('#modal.on'):
+                break
+            i = await pg.evaluate("__letrix.G&&__letrix.G.cur&&__letrix.G.cur.opts?__letrix.G.cur.opts.indexOf(__letrix.G.cur.ans):-1")
+            if i < 0:
+                await pg.wait_for_timeout(300)
+                continue
+            await pg.click(f'#stage .opts button[data-i="{i}"]')
+            await pg.wait_for_timeout(1250)
+        await pg.wait_for_timeout(600)
+        nivel = await pg.evaluate(f"__letrix.P.p['{bloque}']||0")
+        check(nivel == 9, f'la prueba de ubicación desbloquea los niveles ya dominados ({bloque}: {nivel} de 9)')
+        await pg.locator('#mBtns button').last.click()
+
         check(not errs, f'sin errores de JavaScript {errs[:3]}')
         await browser.close()
     print()

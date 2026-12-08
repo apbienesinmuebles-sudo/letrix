@@ -1,4 +1,4 @@
-const C='letrix-v6';
+const C='letrix-v7';
 const CORE=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png',
  './fonts/baloo-2-latin-600-normal.woff2','./fonts/baloo-2-latin-800-normal.woff2',
  './fonts/nunito-latin-500-normal.woff2','./fonts/nunito-latin-700-normal.woff2','./fonts/nunito-latin-800-normal.woff2'];

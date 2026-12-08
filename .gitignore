@@ -1,3 +1,4 @@
 pruebas/*.png
 __pycache__/
 *.pyc
+salidas/
